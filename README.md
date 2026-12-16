@@ -28,18 +28,18 @@
 
 ---
 
-## 🚀 30-Second Quickstart (Windows 10 & 11)
+## 🚀 1-Line PowerShell Install & Quickstart (Windows 10 & 11)
 
-Launch Hamam Browser in **Headless + Turbo + Native MCP/REST API** mode:
+Download (`0.69 MB`), extract, and launch **Hamam Browser v0.6.0** with **Dev Studio + Native MCP + Turbo Mode** in **one single PowerShell command**:
+
+```powershell
+irm https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.6.0/HamamBrowser_v0.6.0_Windows_x64.zip -OutFile "$env:TEMP\HamamBrowser.zip"; Expand-Archive "$env:TEMP\HamamBrowser.zip" "$env:LOCALAPPDATA\HamamBrowserDev" -Force; & "$env:LOCALAPPDATA\HamamBrowserDev\HamamBrowser.exe" --dev --mcp --turbo
+```
+
+Or launch completely **Headless** (`--headless`) for AI agents & automation:
 
 ```powershell
 HamamBrowser.exe --headless --turbo --mcp --api-port=9229 --profile=agent1
-```
-
-Or launch visibly with the **Dev & Agent Studio** panel open:
-
-```powershell
-HamamBrowser.exe --dev --turbo --api-port=9229
 ```
 
 Test immediately from PowerShell or cURL:
