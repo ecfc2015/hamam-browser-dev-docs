@@ -1,4 +1,4 @@
-# 🕊️ Hamam Browser v0.6 — Developer & AI Agent Documentation
+# 🕊️ Hamam Browser v0.6.1 — Developer & AI Agent Documentation
 
 **Hamam Browser** is an ultra-lightweight (**under 1 MB**) Windows 10 & 11 desktop browser featuring a built-in **Local REST API**, **Native MCP (`Model Context Protocol`) Server**, **Standard CDP Port**, **Turbo Media-Free Mode**, **Visual Element Inspector**, and **Smart JSON Network Inspector** — all inside a single standalone desktop package with zero external dependencies and zero telemetry.
 
@@ -24,16 +24,16 @@
 | **Standard CDP Port** | Pass `--agent-port=9222` to expose a standard DevTools Protocol debugging port |
 | **Isolated Multi-Profiles** | Run parallel isolated sessions via `--profile=agent1`, `--profile=agent2`, or `--clean` |
 | **Per-Profile Proxy & Private DNS** | Built-in `HTTP / HTTPS / SOCKS5` per-profile proxy & optional encrypted `DNS-over-HTTPS (DoH)` |
-| **Power-User Workspace** | Dynamic Split Screen (Drag & Drop + Swap), Vertical Tabs + 50-Tab Search, Persistent Smart Zoom, Recently Closed Tabs (`Ctrl+Shift+T`), and flexible Direct/Turbo Downloads |
+| **Power-User Workspace** | **Pin Tabs**, **Auto Form Draft Shield**, **Windows DPAPI Encrypted Vault** (Passwords/Addresses/Cards), **Smart 5-Tool Image Menu** (WebP→PNG/JPG, Copy, 400% Zoom, Visual Search, Translate), Dynamic Split Screen (Drag & Drop + Swap), Vertical Tabs + 50-Tab Search, Persistent Smart Zoom, Recently Closed Tabs (`Ctrl+Shift+T`), and flexible Direct/Turbo Downloads |
 
 ---
 
 ## 🚀 1-Line PowerShell Install & Quickstart (Windows 10 & 11)
 
-Download (`0.69 MB`), extract, and launch **Hamam Browser v0.6.0** with **Dev Studio + Native MCP + Turbo Mode** in **one single PowerShell command**:
+Download (`0.71 MB`), extract, and launch **Hamam Browser v0.6.1** with **Dev Studio + Native MCP + Turbo Mode** in **one single PowerShell command**:
 
 ```powershell
-irm https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.6.0/HamamBrowser_v0.6.0_Windows_x64.zip -OutFile "$env:TEMP\HamamBrowser.zip"; Expand-Archive "$env:TEMP\HamamBrowser.zip" "$env:LOCALAPPDATA\HamamBrowserDev" -Force; & "$env:LOCALAPPDATA\HamamBrowserDev\HamamBrowser.exe" --dev --mcp --turbo
+irm https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.6.1/HamamBrowser_v0.6.1_Windows_x64.zip -OutFile "$env:TEMP\HamamBrowser.zip"; Expand-Archive "$env:TEMP\HamamBrowser.zip" "$env:LOCALAPPDATA\HamamBrowserDev" -Force; & "$env:LOCALAPPDATA\HamamBrowserDev\HamamBrowser.exe" --dev --mcp --turbo
 ```
 
 Or launch completely **Headless** (`--headless`) for AI agents & automation:
