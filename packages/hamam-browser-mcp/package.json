@@ -1,0 +1,42 @@
+{
+  "name": "hamam-browser-mcp",
+  "version": "0.9.5",
+  "description": "Ultra-lightweight (0.91 MB) MCP browser server for Antigravity, Claude Code, OpenAI Codex, Cursor, Windsurf & VS Code — cuts browser token usage by ~85% with native Markdown/DOM extraction, Turbo mode & Human-in-the-Loop pauses.",
+  "type": "module",
+  "bin": {
+    "hamam-browser-mcp": "./bin/hamam-browser-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "browser",
+    "ai-agents",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "cursor",
+    "windsurf",
+    "vscode",
+    "hamam-browser",
+    "lightweight",
+    "web-automation"
+  ],
+  "author": "Mahmud Hamam (Hamam Tech) <https://hamam.shiklikofficial.com/>",
+  "license": "MIT",
+  "homepage": "https://hamam.shiklikofficial.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ecfc2015/hamam-browser-dev-docs.git",
+    "directory": "packages/hamam-browser-mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/ecfc2015/hamam-browser-dev-docs/issues"
+  }
+}
