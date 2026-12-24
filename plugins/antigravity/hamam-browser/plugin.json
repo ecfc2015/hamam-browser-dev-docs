@@ -1,0 +1,21 @@
+{
+  "name": "hamam-browser",
+  "displayName": "Hamam Browser (0.91 MB MCP)",
+  "version": "0.9.5",
+  "description": "Ultra-lightweight (0.91 MB) MCP browser for AI coding agents — cuts browser token usage by ~85% with native Markdown/DOM extraction, Turbo mode, JSON network capture & Human-in-the-Loop pauses.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Open https://hamam.shiklikofficial.com/ in Hamam Browser Turbo mode and extract clean Markdown",
+    "Inspect live JSON/XHR API responses from a web app using Hamam Browser",
+    "Navigate to a login-gated page and pause for me to sign in safely with browser_pause_for_human"
+  ],
+  "author": {
+    "name": "Mahmud Hamam (Hamam Tech)",
+    "url": "https://hamam.shiklikofficial.com/"
+  },
+  "homepage": "https://hamam.shiklikofficial.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ecfc2015/hamam-browser-dev-docs"
+  }
+}
