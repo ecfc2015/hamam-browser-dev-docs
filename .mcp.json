@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hamam-browser": {
+      "command": "npx",
+      "args": ["-y", "hamam-browser-mcp", "--headless", "--turbo"]
+    }
+  }
+}

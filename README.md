@@ -113,7 +113,40 @@ curl http://127.0.0.1:9229/api/markdown
 curl -X POST http://127.0.0.1:9229/mcp -H "Content-Type: application/json" -d "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/list\"}"
 ```
 
-### Connect to MCP Clients (Claude Desktop / Cursor / Antigravity)
+### 🤖 1-Click Setup for AI Coding Agents (Antigravity · Claude Code · OpenAI Codex · Cursor · Windsurf · VS Code)
+
+**Save ~85% of your AI browser tokens & ~400 MB of disk space** using our zero-dependency MIT stdio bridge ([`packages/hamam-browser-mcp`](./packages/hamam-browser-mcp)):
+
+- **Claude Code (Anthropic) — 1-Line MCP CLI:**
+  ```bash
+  claude mcp add hamam-browser -- npx -y hamam-browser-mcp --headless --turbo
+  ```
+- **Claude Code (Anthropic) — Official Plugin Marketplace (MCP + Agent Skill):**
+  ```text
+  /plugin marketplace add ecfc2015/hamam-browser-dev-docs
+  /plugin install hamam-browser@hamam-browser-dev-docs
+  ```
+- **OpenAI Codex CLI:**
+  ```bash
+  codex mcp add hamam-browser -- npx -y hamam-browser-mcp --headless --turbo
+  ```
+- **Google Antigravity — Official Plugin Bundle (MCP + `SKILL.md` + Rules):**
+  Copy [`plugins/antigravity/hamam-browser/`](./plugins/antigravity/hamam-browser/) into `%USERPROFILE%\.gemini\config\plugins\hamam-browser\` (Windows) or `~/.gemini/config/plugins/hamam-browser/` (Linux).
+- **Cursor (1-Click Install):** [Add Hamam Browser MCP to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=hamam-browser&config=eyJjb21tYW5kIjogIm5weCIsICJhcmdzIjogWyIteSIsICJoYW1hbS1icm93c2VyLW1jcCIsICItLWhlYWRsZXNzIiwgIi0tdHVyYm8iXX0=)
+- **VS Code (1-Click Install):** [Add Hamam Browser MCP to VS Code](vscode:mcp/install?%7B%22name%22%3A%20%22hamam-browser%22%2C%20%22command%22%3A%20%22npx%22%2C%20%22args%22%3A%20%5B%22-y%22%2C%20%22hamam-browser-mcp%22%2C%20%22--headless%22%2C%20%22--turbo%22%5D%7D)
+- **Windsurf / Any Stdio MCP Client (`mcp_config.json`):**
+  ```json
+  {
+    "mcpServers": {
+      "hamam-browser": {
+        "command": "npx",
+        "args": ["-y", "hamam-browser-mcp", "--headless", "--turbo"]
+      }
+    }
+  }
+  ```
+
+### Connect to Streamable HTTP MCP Clients Directly (No Node.js Needed)
 Start Hamam Browser with `--mcp` (or click **Start API & MCP** in Dev Studio `Ctrl+Shift+D`), then point any Streamable HTTP MCP client at:
 ```json
 {
