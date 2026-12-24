@@ -1,0 +1,27 @@
+{
+  "name": "hamam-browser-dev-docs",
+  "owner": {
+    "name": "Mahmud Hamam (Hamam Tech)",
+    "url": "https://hamam.shiklikofficial.com/"
+  },
+  "metadata": {
+    "description": "Official plugin marketplace for Hamam Browser (0.91 MB) — Native MCP Server, Agent Skills & 85% token-saving web automation.",
+    "version": "0.9.5"
+  },
+  "plugins": [
+    {
+      "name": "hamam-browser",
+      "source": "./",
+      "description": "Ultra-lightweight (0.91 MB) MCP browser server & Agent Skill for Claude Code — cuts browser token usage by ~85% with Markdown/DOM extraction, Turbo mode & Human-in-the-Loop pauses.",
+      "version": "0.9.5",
+      "author": {
+        "name": "Mahmud Hamam (Hamam Tech)",
+        "url": "https://hamam.shiklikofficial.com/"
+      },
+      "homepage": "https://hamam.shiklikofficial.com/",
+      "repository": "https://github.com/ecfc2015/hamam-browser-dev-docs",
+      "license": "MIT",
+      "keywords": ["mcp", "browser", "automation", "lightweight", "privacy", "hamam-browser"]
+    }
+  ]
+}

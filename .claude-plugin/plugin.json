@@ -1,1 +1,13 @@
-init
+{
+  "name": "hamam-browser",
+  "version": "0.9.5",
+  "description": "Ultra-lightweight (0.91 MB) MCP browser server & Agent Skill — cuts browser token usage by ~85% with native Markdown/DOM extraction, Turbo mode & Human-in-the-Loop pauses.",
+  "author": {
+    "name": "Mahmud Hamam (Hamam Tech)",
+    "url": "https://hamam.shiklikofficial.com/"
+  },
+  "homepage": "https://hamam.shiklikofficial.com/",
+  "repository": "https://github.com/ecfc2015/hamam-browser-dev-docs",
+  "license": "MIT",
+  "keywords": ["mcp", "browser", "automation", "lightweight", "privacy"]
+}
