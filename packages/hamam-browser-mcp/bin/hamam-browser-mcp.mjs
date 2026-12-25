@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * hamam-browser-mcp — Zero-dependency stdio MCP bridge & auto-launcher for Hamam Browser v0.9.6
+ * hamam-browser-mcp — Zero-dependency stdio MCP bridge & auto-launcher for Hamam Browser v1.0.0
  * Works out of the box with Antigravity, Claude Code (Anthropic), Codex (OpenAI), Cursor, Windsurf & VS Code.
  * License: MIT (Bridge only; Hamam Browser itself is Proprietary Freeware © 2026 Mahmud Hamam / Hamam Tech).
  */
@@ -12,11 +12,11 @@ import os from "node:os";
 import path from "node:path";
 import { spawn, execFileSync } from "node:child_process";
 
-const VERSION = "0.9.6";
+const VERSION = "1.0.0";
 const PORTABLE_ZIP_URL =
-  "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.9.6/HamamBrowser_v0.9.6_Windows_x64.zip";
+  "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.0.0/HamamBrowser_v1.0.0_Windows_x64.zip";
 const PORTABLE_ZIP_SHA256 =
-  "3973478F758FEF2CD36F874A724176338A9F4EB36BF708CC59D596482D48A41D";
+  "2650A04D7A076F817B05ED6A1317EA3D8AFD2726EEE6E9C5C296AA7AD78F9E2B";
 
 function parseArgs(argv) {
   const cfg = {
@@ -26,6 +26,7 @@ function parseArgs(argv) {
     turbo: process.env.HAMAM_TURBO !== "0",
     exe: process.env.HAMAM_BROWSER_EXE || "",
     profile: process.env.HAMAM_PROFILE || "",
+    proKey: process.env.HAMAM_PRO_KEY || "",
     autoInstall: process.env.HAMAM_NO_AUTO_INSTALL !== "1",
     showHelp: false,
   };
@@ -45,6 +46,8 @@ function parseArgs(argv) {
     else if (a === "--exe" && argv[i + 1]) cfg.exe = argv[++i];
     else if (a.startsWith("--profile=")) cfg.profile = a.slice(10);
     else if (a === "--profile" && argv[i + 1]) cfg.profile = argv[++i];
+    else if (a.startsWith("--pro-key=")) cfg.proKey = a.slice(10);
+    else if (a === "--pro-key" && argv[i + 1]) cfg.proKey = argv[++i];
   }
   return cfg;
 }
@@ -63,6 +66,7 @@ if (cfg.showHelp) {
       `  --turbo            Block heavy media/fonts/trackers for 3x-5x faster AI browsing (default)\n` +
       `  --no-turbo         Load full media & fonts\n` +
       `  --profile=NAME     Use an isolated named profile\n` +
+      `  --pro-key=KEY      Optional Founding Pro v1.x key (or set HAMAM_PRO_KEY env var)\n` +
       `  --exe=PATH         Explicit path to HamamBrowser executable\n` +
       `  --no-auto-install  Do not auto-download portable Hamam Browser if not installed\n`
   );
@@ -256,10 +260,14 @@ async function ensureHamamRunning() {
       if (cfg.headless) args.push("--headless");
       if (cfg.profile) args.push(`--profile=${cfg.profile}`);
 
+      const childEnv = { ...process.env };
+      if (cfg.proKey) childEnv.HAMAM_PRO_KEY = cfg.proKey;
+
       log(`Launching Hamam Browser MCP server on 127.0.0.1:${cfg.port}...`);
       managedChild = spawn(exe, args, {
         stdio: "ignore",
         windowsHide: cfg.headless,
+        env: childEnv,
       });
       managedChild.on("exit", () => {
         managedChild = null;
