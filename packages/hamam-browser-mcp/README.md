@@ -1,8 +1,8 @@
 # 🕊️ hamam-browser-mcp
 
-**Save ~85% of your AI browser tokens & 400 MB of disk space** — connect **Hamam Browser (`0.91 MB`)** directly to **Antigravity**, **Claude Code (Anthropic)**, **Codex (OpenAI)**, **Cursor**, **Windsurf**, and **VS Code** in one command!
+**Save ~85% of your AI browser tokens & 400 MB of disk space** — connect **Hamam Browser (`0.93 MB`)** directly to **Antigravity**, **Claude Code (Anthropic)**, **Codex (OpenAI)**, **Cursor**, **Windsurf**, and **VS Code** in one command!
 
-Zero external npm dependencies. Auto-launches (and on Windows can auto-download & SHA-256 verify) Hamam Browser's built-in loopback-only (`127.0.0.1`) MCP server with **10 native browser tools**, **Turbo media-free mode**, and **Human-in-the-Loop pauses**.
+Zero external npm dependencies. Auto-launches (and on Windows can auto-download & SHA-256 verify) Hamam Browser's built-in loopback-only (`127.0.0.1`) MCP server with **13 native browser tools**, **Turbo media-free mode**, and **Human-in-the-Loop pauses**.
 
 ## ⚡ 1-Line Install
 
