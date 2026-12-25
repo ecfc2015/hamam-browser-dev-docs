@@ -1,4 +1,4 @@
-# 🔌 Hamam Browser v1.0.0 — REST API & Native MCP Reference
+# 🔌 Hamam Browser v1.0.1 — REST API & Native MCP Reference
 
 Base URL (loopback only): `http://127.0.0.1:9229`  
 OpenAPI 3.0.3 Schema: `GET http://127.0.0.1:9229/openapi.json`  
@@ -46,12 +46,12 @@ If launched with `--api-token=SECRET`, include either header on every request:
 Hamam Browser implements **JSON-RPC 2.0** over Streamable HTTP at `POST http://127.0.0.1:9229/mcp`:
 
 ### Standard Methods
-- `initialize` → returns `protocolVersion: "2024-11-05"`, `serverInfo: { name: "hamam-browser", version: "1.0.0" }`, `capabilities: { tools: {} }`
+- `initialize` → returns `protocolVersion: "2024-11-05"`, `serverInfo: { name: "hamam-browser", version: "1.0.1" }`, `capabilities: { tools: {} }`
 - `tools/list` → returns all **16 browser tools** with JSON schemas
 - `tools/call` → executes any tool and returns standard MCP `content` blocks
 
 ### Exposed MCP Tools (16)
-**11 Core Tools (100% Free & Unlimited Forever):**
+**12 Core Tools (100% Free & Unlimited Forever):**
 1. `browser_navigate` (`url`, optional `waitMs`, `turbo`, `include_markdown`, `include_dom_map`)
 2. `browser_get_markdown`
 3. `browser_get_dom_map`
