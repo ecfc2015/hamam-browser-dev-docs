@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ecfc2015/hamam-browser-mcp",
-  "description": "Ultra-lightweight (0.91 MB) Windows/Linux MCP browser server with 10 tools, ~85% token-saving Markdown/DOM extraction, Turbo mode & Human-in-the-Loop pauses.",
-  "version": "0.9.5",
+  "description": "Ultra-lightweight (0.93 MB) Windows/Linux MCP browser server with 13 tools (incl. console logs, scoped cookies & wait-for-selector), ~85% token-saving Markdown/DOM extraction, Turbo mode & Human-in-the-Loop pauses.",
+  "version": "0.9.6",
   "repository": {
     "url": "https://github.com/ecfc2015/hamam-browser-dev-docs",
     "source": "github"
@@ -11,7 +11,7 @@
     {
       "registryType": "npm",
       "identifier": "hamam-browser-mcp",
-      "version": "0.9.5",
+      "version": "0.9.6",
       "transport": {
         "type": "stdio"
       }

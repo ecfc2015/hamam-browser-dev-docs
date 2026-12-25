@@ -1,6 +1,6 @@
-# 🕊️ Hamam Browser v0.9.5 — Official Docs & Downloads (Windows · Linux · Android)
+# 🕊️ Hamam Browser v0.9.6 — Official Docs & Downloads (Windows · Linux · Android)
 
-**Hamam Browser** is an ultra-lightweight (**~1.16 MB combined across 3 operating systems** — **0.91 MB** Windows Setup / **0.80 MB** Windows Portable ZIP / **0.09 MB** Linux x64 / **0.16 MB** Android APK) cross-platform browser rated **5.0/5 on Microsoft Store**. Built for maximum speed, low RAM (**-60% 10-tab Private RAM**), fluid multi-window tab workflows (**Live 60 FPS Tab Tear-Off & Magnetic Re-Dock**), **100% free 10-language instant translation**, **450+ Ad & Tracker Shield**, **Hybrid BYOK AI Autopilot**, **Local REST API (15 endpoints)**, **Native MCP (`Model Context Protocol`) Server (10 tools)**, **Dark Ghost Ephemeral Mode with 1-Click Burn**, **BYOK Telegram Remote Control**, **Scheduled Tasks**, and **Zero-Knowledge AES-256 Encrypted Folder Sync** — with **zero browsing telemetry** and zero account required.
+**Hamam Browser** is an ultra-lightweight (**~1.16 MB combined across 3 operating systems** — **0.93 MB** Windows Setup / **0.81 MB** Windows Portable ZIP / **0.09 MB** Linux x64 / **0.16 MB** Android APK) cross-platform browser rated **5.0/5 on Microsoft Store**. Built for maximum speed, low RAM (**-60% 10-tab Private RAM**), fluid multi-window tab workflows (**Live 60 FPS Tab Tear-Off & Magnetic Re-Dock**), **100% free 10-language instant translation**, **450+ Ad & Tracker Shield**, **Hybrid BYOK AI Autopilot**, **Local REST API (18 endpoints)**, **Native MCP (`Model Context Protocol`) Server (13 tools)**, **Dark Ghost Ephemeral Mode with 1-Click Burn**, **BYOK Telegram Remote Control**, **Scheduled Tasks**, and **Zero-Knowledge AES-256 Encrypted Folder Sync** — with **zero browsing telemetry** and zero account required.
 
 > **🪟 Official Microsoft Store (Windows 10 & 11 — 5.0/5 Rating):** https://apps.microsoft.com/detail/9MSX4TQ9LW9W  
 > **🌐 Official Website & All Downloads:** https://hamam.shiklikofficial.com/  
@@ -19,15 +19,15 @@
 
 | Platform | Version | Package | Size | Direct Download / Store |
 | :--- | :--- | :--- | :--- | :--- |
-| **Windows 10 & 11 (Store)** | **v0.9.5** | Official Microsoft Store Package (`MSIX`) | **1.28 MB** | [Get it on Microsoft Store](https://apps.microsoft.com/detail/9MSX4TQ9LW9W) |
-| **Windows 10 & 11 (Setup)** | **v0.9.5** | 1-Click Standalone Installer (`EXE`) | **0.91 MB** | [HamamBrowser_Setup.exe](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.9.5/HamamBrowser_Setup.exe) |
-| **Windows 10 & 11 (Portable)** | **v0.9.5** | Zero-Install Portable Archive (`ZIP`) | **0.80 MB** | [HamamBrowser_v0.9.5_Windows_x64.zip](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.9.5/HamamBrowser_v0.9.5_Windows_x64.zip) |
+| **Windows 10 & 11 (Store)** | **v0.9.6** | Official Microsoft Store Package (`MSIX`) | **1.28 MB** | [Get it on Microsoft Store](https://apps.microsoft.com/detail/9MSX4TQ9LW9W) |
+| **Windows 10 & 11 (Setup)** | **v0.9.6** | 1-Click Standalone Installer (`EXE`) | **0.93 MB** | [HamamBrowser_Setup.exe](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.9.6/HamamBrowser_Setup.exe) |
+| **Windows 10 & 11 (Portable)** | **v0.9.6** | Zero-Install Portable Archive (`ZIP`) | **0.81 MB** | [HamamBrowser_v0.9.6_Windows_x64.zip](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.9.6/HamamBrowser_v0.9.6_Windows_x64.zip) |
 | **Linux x64 (Debian / Ubuntu)** | **v0.8.0** | Native `.deb` & Portable `.tar.gz` | **0.09 MB** | [Linux .deb](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.8.1/HamamBrowser_v0.8.0_Linux_x64.deb) · [Linux .tar.gz](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.8.1/HamamBrowser_v0.8.0_Linux_x64.tar.gz) |
 | **Android 7.0+** | **v0.8.0** | Native Signed Package (`APK`) | **0.16 MB** | [HamamBrowser_v0.8.0_Android.apk](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.8.1/HamamBrowser_v0.8.0_Android.apk) |
 
 ---
 
-## ✨ What's New in v0.9.5 (and Recent Milestones)
+## ✨ What's New in v0.9.6 (and Recent Milestones)
 
 - **🪟 Live 60 FPS Tab Tear-Off & Magnetic Re-Dock (`Same-Process ~35ms`):**
   - Drag any tab horizontally to reorder live with a sleek floating tab pill.
@@ -46,7 +46,7 @@
 
 ## 🏗 Architecture & Modern Web Standards
 
-**How does Hamam Browser stay `0.91 MB` while rendering modern web apps?**
+**How does Hamam Browser stay `0.93 MB` while rendering modern web apps?**
 Instead of bundling a duplicated 300 MB rendering runtime inside every installer, Hamam Browser pairs a lean native Windows desktop shell (tab engine, live tear-off & magnetic re-dock governor, RAM hibernation, ad shield, translation pipeline, encrypted local vault, AI/MCP automation, and UI) directly with the **modern Windows system web engine** kept security-patched through Windows Update.
 
 - **Full Modern Standards:** HTML5, CSS3 (Flexbox, Grid, Custom Properties), ES2024 JavaScript, Web APIs, OAuth `window.opener` popups, HTTPS/TLS 1.3, Cookies/IndexedDB, hardware-accelerated Audio/Video, Picture-in-Picture (PiP), and WebGL.
@@ -56,16 +56,16 @@ Instead of bundling a duplicated 300 MB rendering runtime inside every installer
 
 ## ⚡ Why Power Users, Developers & AI Agents Use Hamam Browser
 
-| Capability | Hamam Browser v0.9.5 |
+| Capability | Hamam Browser v0.9.6 |
 | :--- | :--- |
-| **Package Size** | **0.91 MB** Windows Setup / **0.80 MB** Portable ZIP / **0.09 MB** Linux / **0.16 MB** Android |
+| **Package Size** | **0.93 MB** Windows Setup / **0.81 MB** Portable ZIP / **0.09 MB** Linux / **0.16 MB** Android |
 | **Live Tab Tear-Off & Re-Dock** | Instant `~35ms` same-process detach at 60 FPS + emerald magnetic merge into Tab Strip, Split Pane, or URL Bar (zero duplication) |
 | **450+ Ad & Tracker Shield** | Built-in zero-config network & cosmetic blocker + 1-click per-site whitelist |
 | **True Tab Sleep & RAM Guardian** | Sleeps inactive tabs while preserving exact scroll position & SPA URLs (**-60% 10-tab Private RAM**) |
 | **100% Free Translation (10 Langs)** | Instant highlight translation card + full-page in-place translate (`Alt+T`) with live language switcher — zero API key |
 | **Hybrid AI Autopilot (BYOK)** | Manual + AI browsing side-by-side (Gemini / OpenAI / Local Ollama) with safe automatic pause before passwords & payments |
 | **Built-in MCP Server** | Native `JSON-RPC 2.0` at `POST http://127.0.0.1:9229/mcp` (**10 standard tools**) |
-| **Local HTTP / JSON REST API** | Built-in `127.0.0.1` API (**15 endpoints**) + automatic `GET /openapi.json` (OpenAPI 3.0.3) |
+| **Local HTTP / JSON REST API** | Built-in `127.0.0.1` API (**18 endpoints**) + automatic `GET /openapi.json` (OpenAPI 3.0.3) |
 | **LLM-Ready Markdown & DOM Map** | Converts live rendered pages into clean Markdown & numbered interactive maps (~85% fewer tokens) |
 | **Telegram Remote & Scheduler** | Control your browser from your phone via your own BYOK Telegram bot + schedule recurring tasks locally |
 | **Zero-Knowledge AES-256 Sync** | Sync bookmarks & settings through any folder you own with local AES-256 + HMAC-SHA256 encryption — zero cloud servers |
@@ -78,14 +78,14 @@ Instead of bundling a duplicated 300 MB rendering runtime inside every installer
 
 ## 🚀 1-Line Quickstart
 
-### Windows 10 & 11 (1-Click Setup — `0.91 MB`)
+### Windows 10 & 11 (1-Click Setup — `0.93 MB`)
 ```powershell
-$p="$env:TEMP\HamamBrowser_Setup.exe"; irm "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.9.5/HamamBrowser_Setup.exe" -OutFile $p; Start-Process $p
+$p="$env:TEMP\HamamBrowser_Setup.exe"; irm "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.9.6/HamamBrowser_Setup.exe" -OutFile $p; Start-Process $p
 ```
 
-### Windows 10 & 11 (Portable Dev + MCP + Turbo — `0.80 MB`)
+### Windows 10 & 11 (Portable Dev + MCP + Turbo — `0.81 MB`)
 ```powershell
-irm https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.9.5/HamamBrowser_v0.9.5_Windows_x64.zip -OutFile "$env:TEMP\HamamBrowser.zip"; Expand-Archive "$env:TEMP\HamamBrowser.zip" "$env:LOCALAPPDATA\HamamBrowserDev" -Force; & "$env:LOCALAPPDATA\HamamBrowserDev\HamamBrowser.exe" --dev --mcp --turbo
+irm https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.9.6/HamamBrowser_v0.9.6_Windows_x64.zip -OutFile "$env:TEMP\HamamBrowser.zip"; Expand-Archive "$env:TEMP\HamamBrowser.zip" "$env:LOCALAPPDATA\HamamBrowserDev" -Force; & "$env:LOCALAPPDATA\HamamBrowserDev\HamamBrowser.exe" --dev --mcp --turbo
 ```
 
 ### Linux x64 (Debian / Ubuntu `.deb` — `0.09 MB`)
@@ -167,7 +167,7 @@ Start Hamam Browser with `--mcp` (or click **Start API & MCP** in Dev Studio `Ct
 
 | Flag | Example | Description |
 | :--- | :--- | :--- |
-| `--mcp` | `--mcp` | Enables the built-in Local REST API (15 endpoints) & Native MCP server (10 tools) on default port `9229` |
+| `--mcp` | `--mcp` | Enables the built-in Local REST API (18 endpoints) & Native MCP server (13 tools) on default port `9229` |
 | `--api-port=PORT` | `--api-port=9229` | Starts the loopback-only (`127.0.0.1`) REST API + MCP server on `PORT` (also `--mcp-port=PORT`) |
 | `--api-token=SECRET` | `--api-token=mysecret` | Requires `Authorization: Bearer mysecret` or `X-Hamam-Token: mysecret` on all requests |
 | `--headless` | `--headless` | Runs cleanly in the background with no visible taskbar window |
@@ -202,8 +202,8 @@ Start Hamam Browser with `--mcp` (or click **Start API & MCP** in Dev Studio `Ct
 
 | File | Version | Size | SHA-256 |
 | :--- | :--- | :--- | :--- |
-| `HamamBrowser_Setup.exe` | **v0.9.5** | `0.91 MB` (`957,440` B) | `4391AE59F6A8610618072516BBF3FB7B024B4FE3EFBB52A26A25E97560F1ED6B` |
-| `HamamBrowser_v0.9.5_Windows_x64.zip` | **v0.9.5** | `0.80 MB` (`834,206` B) | `3C517E55D11D443CF45B10984E0FCE3394991D1124C2BBC3B7CA14515D5C4146` |
+| `HamamBrowser_Setup.exe` | **v0.9.6** | `0.93 MB` (`957,440` B) | `1B2A96AE27700A054F67E94F265FCD07D94A2E4024AF13AC78B8A2494638867A` |
+| `HamamBrowser_v0.9.6_Windows_x64.zip` | **v0.9.6** | `0.81 MB` (`834,206` B) | `3973478F758FEF2CD36F874A724176338A9F4EB36BF708CC59D596482D48A41D` |
 | `HamamBrowser_v0.8.0_Linux_x64.deb` | **v0.8.0** | `0.09 MB` (`95,188` B) | `9E392D3DEEF7665EC9BD9D5D83F5694DDD4517E839D2D9944BE3AE1590FD50CA` |
 | `HamamBrowser_v0.8.0_Linux_x64.tar.gz` | **v0.8.0** | `0.09 MB` (`98,660` B) | `E95C7830D830669A10AFB1C6708F791474444CCC33D0E638412F22F98ADDCF49` |
 | `HamamBrowser_v0.8.0_Android.apk` | **v0.8.0** | `0.16 MB` (`164,654` B) | `F6B15FD6411A2AB74C1DCF5B4922A6F239E215EFFA478CB7F1B97EA40C65ABA1` |
