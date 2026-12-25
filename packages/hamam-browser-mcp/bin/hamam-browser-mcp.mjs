@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * hamam-browser-mcp — Zero-dependency stdio MCP bridge & auto-launcher for Hamam Browser v0.9.5
+ * hamam-browser-mcp — Zero-dependency stdio MCP bridge & auto-launcher for Hamam Browser v0.9.6
  * Works out of the box with Antigravity, Claude Code (Anthropic), Codex (OpenAI), Cursor, Windsurf & VS Code.
  * License: MIT (Bridge only; Hamam Browser itself is Proprietary Freeware © 2026 Mahmud Hamam / Hamam Tech).
  */
@@ -12,11 +12,11 @@ import os from "node:os";
 import path from "node:path";
 import { spawn, execFileSync } from "node:child_process";
 
-const VERSION = "0.9.5";
+const VERSION = "0.9.6";
 const PORTABLE_ZIP_URL =
-  "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.9.5/HamamBrowser_v0.9.5_Windows_x64.zip";
+  "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.9.6/HamamBrowser_v0.9.6_Windows_x64.zip";
 const PORTABLE_ZIP_SHA256 =
-  "3C517E55D11D443CF45B10984E0FCE3394991D1124C2BBC3B7CA14515D5C4146";
+  "3973478F758FEF2CD36F874A724176338A9F4EB36BF708CC59D596482D48A41D";
 
 function parseArgs(argv) {
   const cfg = {
