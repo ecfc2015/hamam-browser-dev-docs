@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * hamam-browser-mcp — Zero-dependency stdio MCP bridge & auto-launcher for Hamam Browser v1.1.1
+ * hamam-browser-mcp — Zero-dependency stdio MCP bridge & auto-launcher for Hamam Browser v1.1.2
  * Works out of the box with Antigravity, Claude Code (Anthropic), Codex (OpenAI), Cursor, Windsurf & VS Code.
  * License: MIT (Bridge only; Hamam Browser itself is Proprietary Freeware © 2026 Mahmud Hamam / Hamam Tech).
  */
@@ -12,11 +12,11 @@ import os from "node:os";
 import path from "node:path";
 import { spawn, execFileSync } from "node:child_process";
 
-const VERSION = "1.1.1";
+const VERSION = "1.1.2";
 const PORTABLE_ZIP_URL =
-  "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.1/HamamBrowser_v1.1.1_Windows_x64.zip";
+  "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.2/HamamBrowser_v1.1.2_Windows_x64.zip";
 const PORTABLE_ZIP_SHA256 =
-  "99E23A4D6EA16AD8F54D0D6E6FA641AB2A8A384CE896DC411CC30B697F2B50D3";
+  "0CB3265B7F822094CE6A5E58DACC5DB4416AF0780E0C2F0E63C093E231B3723F";
 
 function parseArgs(argv) {
   const cfg = {
@@ -76,6 +76,7 @@ if (cfg.showHelp) {
 const log = (msg) => process.stderr.write(`[hamam-browser-mcp] ${msg}\n`);
 const baseUrl = `http://127.0.0.1:${cfg.port}`;
 let managedChild = null;
+let attachedSharedHost = false;
 let ensurePromise = null;
 
 function findInstalledBinary() {
@@ -218,13 +219,85 @@ function localHttpJson(method, urlPath, bodyObj = null, timeoutMs = 30000) {
   });
 }
 
-async function isServerAlive() {
+async function probeServerStatus() {
   try {
     const res = await localHttpJson("GET", "/api/status", null, 500);
-    return res.status === 200 || res.status === 401;
+    if (res.status === 200) return "ok";
+    if (res.status === 401) return "auth_mismatch";
+    return "down";
   } catch {
-    return false;
+    return "down";
   }
+}
+
+async function isServerAlive() {
+  return (await probeServerStatus()) === "ok";
+}
+
+function tryAttachViaProfileHostPipe(reqPort, timeoutMs = 1500) {
+  if (process.platform !== "win32" || cfg.profile) return Promise.resolve(null);
+  return new Promise((resolve) => {
+    const user = (process.env.USERNAME || "Default").replace(/[\\ ]/g, "_");
+    const pipePath = `\\\\.\\pipe\\HamamBrowser_ProfileHost_${user}`;
+    let settled = false;
+    let data = "";
+    const sock = net.createConnection(pipePath);
+    const done = (val) => {
+      if (settled) return;
+      settled = true;
+      try { sock.destroy(); } catch {}
+      resolve(val);
+    };
+    sock.setTimeout(timeoutMs, () => done(null));
+    sock.on("error", () => done(null));
+    sock.on("connect", () => {
+      sock.write(`ATTACH_MCP ${reqPort}\n`);
+    });
+    sock.on("data", (chunk) => {
+      data += chunk.toString("utf8");
+      const nl = data.indexOf("\n");
+      if (nl !== -1) {
+        try {
+          const parsed = JSON.parse(data.slice(0, nl).trim());
+          if (parsed && parsed.ok && parsed.port) return done(parsed);
+        } catch {}
+        done(null);
+      }
+    });
+    sock.on("end", () => {
+      if (!settled && data.trim()) {
+        try {
+          const parsed = JSON.parse(data.trim());
+          if (parsed && parsed.ok && parsed.port) return done(parsed);
+        } catch {}
+      }
+      done(null);
+    });
+  });
+}
+
+async function acquireSpawnLock(lockPath) {
+  for (let i = 0; i < 20; i++) {
+    try {
+      const fd = fs.openSync(lockPath, "wx");
+      fs.writeFileSync(fd, `${process.pid}:${Date.now()}`);
+      fs.closeSync(fd);
+      return true;
+    } catch {
+      try {
+        const st = fs.statSync(lockPath);
+        if (Date.now() - st.mtimeMs > 15000) {
+          fs.unlinkSync(lockPath);
+          continue;
+        }
+      } catch {}
+      await new Promise((r) => setTimeout(r, 350));
+      // While waiting for another bridge spawning the shared host, re-check the pipe!
+      const attached = await tryAttachViaProfileHostPipe(cfg.port, 800);
+      if (attached) return attached;
+    }
+  }
+  return false;
 }
 
 async function ensureHamamRunning() {
@@ -232,8 +305,61 @@ async function ensureHamamRunning() {
   if (ensurePromise) return ensurePromise;
 
   ensurePromise = (async () => {
+    const useSharedPipe = process.platform === "win32" && !cfg.profile && !cfg.exe;
+    const lockPath = path.join(os.tmpdir(), "hamam_mcp_spawn.lock");
+    let ownsLock = false;
     try {
-      if (await isServerAlive()) return;
+      let st = await probeServerStatus();
+      if (st === "ok") return;
+
+      // 1) SINGLE-PROFILE UNIFICATION: Attach directly to any running Hamam Browser (personal or headless)
+      //    so at most ONE process ever touches the default WebView2 UserDataFolder (zero white screens / zero 401!).
+      if (useSharedPipe) {
+        const attached = await tryAttachViaProfileHostPipe(cfg.port, 1500);
+        if (attached) {
+          cfg.port = attached.port;
+          cfg.token = attached.token || "";
+          attachedSharedHost = true;
+          log(`Attached to running Hamam Browser host (PID ${attached.pid}) on 127.0.0.1:${cfg.port}`);
+          return;
+        }
+
+        const lockRes = await acquireSpawnLock(lockPath);
+        if (lockRes && typeof lockRes === "object" && lockRes.ok) {
+          cfg.port = lockRes.port;
+          cfg.token = lockRes.token || "";
+          attachedSharedHost = true;
+          log(`Attached to warming Hamam Browser host (PID ${lockRes.pid}) on 127.0.0.1:${cfg.port}`);
+          return;
+        }
+        ownsLock = lockRes === true;
+
+        // Re-check pipe once after acquiring lock
+        const attached2 = await tryAttachViaProfileHostPipe(cfg.port, 1000);
+        if (attached2) {
+          cfg.port = attached2.port;
+          cfg.token = attached2.token || "";
+          attachedSharedHost = true;
+          log(`Attached to running Hamam Browser host (PID ${attached2.pid}) on 127.0.0.1:${cfg.port}`);
+          return;
+        }
+      }
+
+      // If another session owns cfg.port with a different auth token, step to the next free port automatically!
+      st = await probeServerStatus();
+      if (st === "ok") return;
+      if (st === "auth_mismatch") {
+        const origPort = cfg.port;
+        for (let step = 1; step <= 20; step++) {
+          cfg.port = origPort + step;
+          const nextSt = await probeServerStatus();
+          if (nextSt === "ok") return;
+          if (nextSt === "down") {
+            log(`Port ${origPort} is owned by another session (401); switching cleanly to free port ${cfg.port}`);
+            break;
+          }
+        }
+      }
 
       let exe = findInstalledBinary();
       if (!exe) {
@@ -264,16 +390,22 @@ async function ensureHamamRunning() {
       if (cfg.proKey) childEnv.HAMAM_PRO_KEY = cfg.proKey;
 
       log(`Launching Hamam Browser MCP server on 127.0.0.1:${cfg.port}...`);
+      const shouldDetach = useSharedPipe;
       managedChild = spawn(exe, args, {
         stdio: "ignore",
         windowsHide: cfg.headless,
+        detached: shouldDetach,
         env: childEnv,
       });
+      if (shouldDetach) {
+        attachedSharedHost = true;
+        try { managedChild.unref(); } catch {}
+      }
       managedChild.on("exit", () => {
         managedChild = null;
       });
 
-      const deadline = Date.now() + 18000;
+      const deadline = Date.now() + 22000;
       while (Date.now() < deadline) {
         if (await isServerAlive()) {
           log(`Connected to Hamam Browser MCP server on 127.0.0.1:${cfg.port}`);
@@ -283,6 +415,9 @@ async function ensureHamamRunning() {
       }
       throw new Error(`Timed out waiting for Hamam Browser MCP server on 127.0.0.1:${cfg.port}`);
     } finally {
+      if (ownsLock) {
+        try { fs.unlinkSync(lockPath); } catch {}
+      }
       ensurePromise = null;
     }
   })();
@@ -381,6 +516,15 @@ process.stdin.on("data", (chunk) => {
 });
 
 function cleanup() {
+  if (attachedSharedHost) {
+    // NEVER force-kill a shared host that may also be hosting the user's open personal browser window!
+    // Politely notify disconnect; the host exits automatically ONLY if no visible personal window is open.
+    try {
+      localHttpJson("POST", "/api/mcp-disconnect", {}, 600).catch(() => {});
+    } catch {}
+    managedChild = null;
+    return;
+  }
   if (managedChild && !managedChild.killed) {
     try {
       managedChild.kill();
