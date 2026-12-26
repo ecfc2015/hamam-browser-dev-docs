@@ -1,9 +1,9 @@
 ---
 name: hamam-browser
-description: Drive the under-1MB (0.94 MB) Hamam Browser v1.0.1 via its 16 native localhost MCP tools (single-round-trip navigate+markdown, 275ms local batching, 5-URL parallel reader, tab control, console logs, scoped cookies, selector waiting, JSON/XHR inspection, screenshots, image saving, and safe Human-in-the-Loop pauses). Use whenever you need fast, low-RAM, token-efficient (~85% fewer tokens) web browsing or live debugging on Windows/Linux.
+description: Drive the under-1MB (0.96 MB) Hamam Browser v1.1.0 via its 18 native localhost MCP tools (single-round-trip navigate+markdown, 275ms local batching, 5-URL parallel reader, tab control, console logs, scoped cookies, selector waiting, JSON/XHR inspection, screenshots, image saving, and safe Human-in-the-Loop pauses). Use whenever you need fast, low-RAM, token-efficient (~85% fewer tokens) web browsing or live debugging on Windows/Linux.
 ---
 
-# Hamam Browser v1.0.1 MCP Skill
+# Hamam Browser v1.1.0 MCP Skill
 
 Use the **`hamam-browser`** MCP server (**16** native tools: **12 unlimited free core tools** + **5 Pro Turbo tools** with 15 free calls/day or unlimited Founding Pro `v1.x`) for fast, low-RAM, token-efficient web automation, web debugging, and research.
 
