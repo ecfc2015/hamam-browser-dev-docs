@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ecfc2015/hamam-browser-mcp",
-  "description": "Under-1MB (0.96 MB) Windows/Linux MCP browser server with 18 native tools (275ms local batching, 5-URL parallel read, tab management, console logs, scoped cookies, single-round-trip Markdown/DOM), ~85% fewer tokens & Human-in-the-Loop pauses.",
-  "version": "1.1.0",
+  "description": "Under-1MB (0.97 MB) Windows/Linux MCP browser server with 18 native tools (-97.7% BPE tokens, isolated agent window w/ 3-min auto-sleep, optional local TTL/ETag cache, 275ms local batching, 5-URL parallel read, compact @id DOM map, real CDP click+delta & Human-in-the-Loop pauses).",
+  "version": "1.1.1",
   "repository": {
     "url": "https://github.com/ecfc2015/hamam-browser-dev-docs",
     "source": "github"
@@ -11,7 +11,7 @@
     {
       "registryType": "npm",
       "identifier": "hamam-browser-mcp",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "transport": {
         "type": "stdio"
       }

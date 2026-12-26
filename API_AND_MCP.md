@@ -1,4 +1,4 @@
-# 🔌 Hamam Browser v1.1.0 — REST API & Native MCP Reference
+# 🔌 Hamam Browser v1.1.1 — REST API & Native MCP Reference
 
 Base URL (loopback only): `http://127.0.0.1:9229`  
 OpenAPI 3.0.3 Schema: `GET http://127.0.0.1:9229/openapi.json`  
@@ -16,7 +16,7 @@ If launched with `--api-token=SECRET`, include either header on every request:
 | :--- | :--- | :--- | :--- |
 | `GET /api/status` | — | Free | Returns version, active URL/title, tab count, RAM MB, Turbo status, CDP port, MCP URL & Pro quota status |
 | `GET /openapi.json` | — | Free | Full OpenAPI 3.0.3 specification |
-| `POST /api/navigate` | `{"url":"https://...","waitMs":250,"turbo":true,"include_markdown":true,"include_dom_map":false}` | Free | Navigates active tab, waits for settle delay, and optionally returns Markdown & DOM map in **1 round-trip** |
+| `POST /api/navigate` | `{"url":"https://...","waitMs":250,"turbo":true,"include_markdown":true,"include_dom_map":false,"cache_ttl_sec":0}` | Free | Navigates active tab (or Isolated Agent Window), waits for DOM-quiet settle, supports optional local TTL + ETag caching (`cache_ttl_sec`), and optionally returns Markdown & compact DOM map in **1 round-trip** |
 | `GET /api/markdown` | — | Free | Converts live rendered page into clean LLM-ready Markdown (~85% fewer tokens) |
 | `GET /api/dom-map` | — | Free | Returns compact numbered JSON map of visible interactive elements & CSS selectors |
 | `POST /api/extract` | `{"selector":"h1","attribute":"text","all":false}` | Free | Extracts text, HTML, or any attribute matching a CSS selector |
@@ -31,7 +31,7 @@ If launched with `--api-token=SECRET`, include either header on every request:
 | `POST /api/save-image` | `{"url":"best","filename":"hero","format":"png"}` | Free | Downloads and saves a direct image URL (or `"best"` largest crisp visible photo on page) to Downloads |
 | `POST /api/wait-for-selector` | `{"selector":"#ready","timeout_ms":5000}` | Free | Waits for a CSS selector to appear on the active page (up to 15s) before reading or interacting |
 | `POST /api/batch` | `{"steps":[...],"continue_on_error":false}` | Pro Turbo* | Executes up to 20 actions locally in **ONE round-trip (`~275 ms`)** |
-| `POST /api/read-many` | `{"urls":[...],"max_chars_per_page":4000}` | Pro Turbo* | Reads clean Markdown from up to 5 URLs in parallel (`0 MB` extra WebView RAM) |
+| `POST /api/read-many` | `{"urls":[...],"max_chars_per_page":4000,"cache_ttl_sec":0}` | Pro Turbo* | Reads clean Markdown from up to 5 URLs in parallel (`0 MB` extra WebView RAM) with optional local TTL + ETag caching |
 | `GET / POST /api/tabs` | `{"action":"list\|open\|switch\|close","url":"","index":0}` | Pro Turbo* | Lists, opens, switches, or closes browser tabs |
 | `GET /api/console` | `?level=all&clear=false` | Pro Turbo* | Returns captured browser console logs (`log`, `info`, `warn`, `error`) and uncaught JS runtime errors |
 | `GET /api/cookies` | `?url=...&include_httponly=false` | Pro Turbo* | Reads cookies scoped to the active page URL (`HttpOnly` values redacted by default for security) |
@@ -46,7 +46,7 @@ If launched with `--api-token=SECRET`, include either header on every request:
 Hamam Browser implements **JSON-RPC 2.0** over Streamable HTTP at `POST http://127.0.0.1:9229/mcp`:
 
 ### Standard Methods
-- `initialize` → returns `protocolVersion: "2024-11-05"`, `serverInfo: { name: "hamam-browser", version: "1.1.0" }`, `capabilities: { tools: {} }`
+- `initialize` → returns `protocolVersion: "2024-11-05"`, `serverInfo: { name: "hamam-browser", version: "1.1.1" }`, `capabilities: { tools: {} }`
 - `tools/list` → returns all **16 browser tools** with JSON schemas
 - `tools/call` → executes any tool and returns standard MCP `content` blocks
 
