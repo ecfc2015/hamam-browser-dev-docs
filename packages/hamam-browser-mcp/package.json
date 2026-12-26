@@ -1,7 +1,7 @@
 {
   "name": "hamam-browser-mcp",
-  "version": "1.1.1",
-  "description": "Under-1MB (0.97 MB) native MCP browser server for Antigravity, Claude Code, OpenAI Codex, Cursor, Windsurf & VS Code — 18 native MCP tools, isolated agent window w/ 3-min auto-sleep, local TTL/ETag cache, compact @id DOM map, -97.7% BPE browser tokens.",
+  "version": "1.1.2",
+  "description": "Under-1MB (0.98 MB) native MCP browser server for Antigravity, Claude Code, OpenAI Codex, Cursor, Windsurf & VS Code — 18 native MCP tools, isolated agent window w/ 3-min auto-sleep, local TTL/ETag cache, compact @id DOM map, -97.7% BPE browser tokens.",
   "type": "module",
   "bin": {
     "hamam-browser-mcp": "bin/hamam-browser-mcp.mjs"
