@@ -7,7 +7,8 @@
 > **🪟 Official Microsoft Store (Windows 10 & 11 — 5.0/5 Rating):** https://apps.microsoft.com/detail/9MSX4TQ9LW9W  
 > **🌐 Official Website & All Downloads:** https://hamam.shiklikofficial.com/  
 > **🤖 AI / LLM Technical Context:** [`llms.txt`](https://hamam.shiklikofficial.com/llms.txt) · [`llms-full.txt`](https://hamam.shiklikofficial.com/llms-full.txt)  
-> **🎬 Live Demo Video (YouTube):** https://youtu.be/H8iFe6j44QI  
+> **🎬 v1.1.3 Live Demo — Photo-to-Form AI Autofill (YouTube):** https://youtu.be/EkxXdAwYL3c  
+> **🎬 60s Platform Overview Demo (YouTube):** https://youtu.be/H8iFe6j44QI  
 > **🚀 Product Hunt Launch Page:** https://www.producthunt.com/products/hamam-browser?launch=hamam-browser  
 > **💛 itch.io Page & Devlogs:** https://hamamstudios.itch.io/hamam-browser  
 > **🔌 MCP Servers Directory:** https://mcpservers.org/servers/ecfc2015/hamam-browser-dev-docs  
@@ -80,7 +81,7 @@
 
 ## 🏗 Architecture & Modern Web Standards
 
-**How does Hamam Browser stay `0.96 MB` while rendering modern web apps?**
+**How does Hamam Browser stay `0.91 MB` (portable) while rendering modern web apps?**
 Instead of bundling a duplicated 300 MB rendering runtime inside every installer, Hamam Browser pairs a lean native Windows desktop shell (tab engine, live tear-off & magnetic re-dock governor, RAM hibernation, ad shield, translation pipeline, encrypted local vault, AI/MCP automation, and UI) directly with the **modern Windows system web engine** kept security-patched through Windows Update.
 
 - **Full Modern Standards:** HTML5, CSS3 (Flexbox, Grid, Custom Properties), ES2024 JavaScript, Web APIs, OAuth `window.opener` popups, HTTPS/TLS 1.3, Cookies/IndexedDB, hardware-accelerated Audio/Video, Picture-in-Picture (PiP), and WebGL.
