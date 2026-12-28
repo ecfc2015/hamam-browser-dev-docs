@@ -1,7 +1,7 @@
 {
   "name": "hamam-browser",
-  "version": "0.9.6",
-  "description": "Ultra-lightweight (0.93 MB) MCP browser server & Agent Skill — cuts browser token usage by ~85% with native Markdown/DOM extraction, Turbo mode & Human-in-the-Loop pauses.",
+  "version": "1.1.3",
+  "description": "Under-1MB MCP browser server (19 native tools: 14 free core + 5 Pro Turbo, 275ms batching, 5-URL parallel read, two-way live control) & Agent Skill: -97.7% tokens vs raw HTML (~85% vs accessibility snapshots).",
   "author": {
     "name": "Mahmud Hamam (Hamam Tech)",
     "url": "https://hamam.shiklikofficial.com/"
