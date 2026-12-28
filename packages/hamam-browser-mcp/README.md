@@ -1,19 +1,27 @@
-# 🕊️ hamam-browser-mcp
+# 🕊️ hamam-browser-mcp (`v1.1.3`)
 
-**Save ~85% of your AI browser tokens & 400 MB of disk space** — connect **Hamam Browser (`0.93 MB`)** directly to **Antigravity**, **Claude Code (Anthropic)**, **Codex (OpenAI)**, **Cursor**, **Windsurf**, and **VS Code** in one command!
+**Save Tokens (-97.7% vs raw HTML · ~85% vs accessibility snapshots) · Save RAM (174.6 MB 1-tab / 127.1 MB 5-tab sleep) · Fast & Under 1 MB**
 
-Zero external npm dependencies. Auto-launches (and on Windows can auto-download & SHA-256 verify) Hamam Browser's built-in loopback-only (`127.0.0.1`) MCP server with **13 native browser tools**, **Turbo media-free mode**, and **Human-in-the-Loop pauses**.
+Connect **Hamam Browser (`v1.1.3`)** directly to **Antigravity**, **Claude Code (Anthropic)**, **Codex (OpenAI)**, **Cursor**, **Windsurf**, and **VS Code** in one command.
+
+Zero external npm dependencies. Auto-launches (and on Windows optionally auto-downloads & SHA-256 verifies) Hamam Browser's built-in loopback-only (`127.0.0.1`) MCP server with **19 native browser tools**, **two-way live human control**, **optional local TTL + ETag caching (`cache_ttl_sec`)**, **single-round-trip batching (`275 ms`)**, **5-URL parallel reader (`0 MB` extra RAM)**, **Turbo media-free mode**, and **Human-in-the-Loop pauses**.
 
 ## ⚡ 1-Line Install
 
 ### Claude Code (Anthropic)
 ```bash
-claude mcp add hamam-browser -- npx -y hamam-browser-mcp
+claude mcp add hamam-browser -- npx -y hamam-browser-mcp@1.1.3 --headless --turbo
 ```
+*(Or via the official plugin marketplace: `/plugin marketplace add ecfc2015/hamam-browser-dev-docs` then `/plugin install hamam-browser@hamam-browser-dev-docs`)*
 
 ### OpenAI Codex CLI
 ```bash
-codex mcp add hamam-browser -- npx -y hamam-browser-mcp
+codex mcp add hamam-browser -- npx -y hamam-browser-mcp@1.1.3 --headless --turbo
+```
+
+### Isolated Profile Mode (Recommended for Maximum Profile Isolation)
+```bash
+npx -y hamam-browser-mcp@1.1.3 --profile=agent --visible --no-auto-install
 ```
 
 ### Antigravity / Cursor / Windsurf / VS Code (`mcp_config.json`)
@@ -22,30 +30,48 @@ codex mcp add hamam-browser -- npx -y hamam-browser-mcp
   "mcpServers": {
     "hamam-browser": {
       "command": "npx",
-      "args": ["-y", "hamam-browser-mcp"]
+      "args": ["-y", "hamam-browser-mcp@1.1.3", "--headless", "--turbo"]
     }
   }
 }
 ```
 
-## 🛠️ 10 Native MCP Tools Included
-1. `browser_navigate` — Navigate with optional `--turbo` media/font blocking & load settle delay
-2. `browser_get_markdown` — Extract clean LLM-ready Markdown (~85% fewer tokens than raw HTML/DOM)
-3. `browser_get_dom_map` — Compact numbered map of visible interactive elements & CSS selectors
-4. `browser_extract_selector` — Extract text, HTML, or attributes by CSS selector
-5. `browser_click` — Scroll into view and click an element
-6. `browser_type` — Focus, type text, dispatch input/change events, optionally submit
-7. `browser_screenshot` — Capture PNG screenshot as native MCP image block
-8. `browser_get_json_network` — Inspect captured live `JSON / XHR` API responses
-9. `browser_pause_for_human` — Bring browser to foreground safely for human login/2FA/payment
-10. `browser_save_image` — Download direct image URL or `"best"` largest visible photo to Downloads
+## 🛠️ 19 Native MCP Tools Included
 
-## 🔒 Security Model
-- Loopback-only (`127.0.0.1`) with automatic per-session ephemeral Bearer token when auto-launched.
-- Mandatory SHA-256 cryptographic verification before extracting any auto-downloaded portable binary.
-- Zero browsing telemetry. Official Microsoft Store ID: `9MSX4TQ9LW9W` (`5.0/5` rating).
+### 🟢 14 Core Tools (100% Free & Unlimited Forever)
+1. `browser_navigate`: Navigate with optional `turbo`, `cache_ttl_sec`, and single-round-trip `include_markdown` + `include_dom_map`
+2. `browser_get_markdown`: Extract clean LLM-ready Markdown (`-97.7%` vs raw HTML, `~85%` vs accessibility snapshots) with `query` grep & `offset`
+3. `browser_get_dom_map`: Compact `@id` map of visible interactive elements with `filter`
+4. `browser_extract_selector`: Extract text, HTML, or attributes by `@id` or CSS selector
+5. `browser_click`: Real CDP mouse click via `@id`, CSS selector, visible `text`, or `(x, y)` coordinates + `newly_opened` delta
+6. `browser_type`: Focus, type text (`contenteditable` & Shadow DOM supported), optionally submit
+7. `browser_input`: Native CDP keyboard shortcuts (`Escape`, `Control+a`, `Enter`, `PageDown`) and smooth scrolling
+8. `browser_screenshot`: Capture token-light JPEG (`q=75` default) or PNG screenshot (supports `full_page: true` up to `16,000px`)
+9. `browser_get_json_network`: Inspect captured live `JSON / XHR` API responses
+10. `browser_pause_for_human`: Bring browser to foreground safely for human login, 2FA, CAPTCHA, or checkout
+11. `browser_save_image`: Download direct image URL or `"best"` largest visible photo to Downloads
+12. `browser_wait_for_selector`: Wait cleanly for dynamic DOM elements before interacting
+13. `browser_upload_file`: Attach local files directly to `input[type=file]` via CDP `DOM.setFileInputFiles`
+14. `browser_get_user_messages`: Receive live two-way human steering instructions and pause/resume state from the browser toolbar
+
+### ⚡ 5 Pro Turbo Tools (15 Free Calls/Day Forever · Unlimited w/ Founding Pro `v1.x`)
+15. `browser_batch`: Execute up to 20 browser steps locally in **ONE single MCP round-trip (`~275 ms`)**
+16. `browser_read_many`: Read clean Markdown from up to 5 URLs in parallel (`0 MB` extra WebView RAM) with optional `cache_ttl_sec`
+17. `browser_tabs`: List, open, switch, and close tabs directly from your agent
+18. `browser_get_console_logs`: Inspect runtime console logs (`log`, `warn`, `error`) and uncaught exceptions
+19. `browser_get_cookies`: Inspect scoped cookies (`HttpOnly` values redacted by default for security)
+
+> **Founding Pro (`v1.x`) ($19 One-Time, First 100 Only, No Subscription):** Own all `v1.x` updates forever with unlimited Pro Turbo MCP. Works 100% offline via Hamam Browser -> Support/Pro Key or `HAMAM_PRO_KEY` / `--pro-key=HAMAM-V1-...`. Get your key at [itch.io](https://hamamstudios.itch.io/hamam-browser).
+
+## 🔒 Security Model (19/19 Live Security Checks Verified)
+- Loopback-only (`127.0.0.1`) with mandatory `Host` checks, `Origin` & `Sec-Fetch-Site` blocking, zero CORS headers, and constant-time 128-bit token auth.
+- Zero arbitrary JavaScript `eval` tool exposed on the MCP surface; `file://` and `javascript:` navigation schemes strictly blocked; `HttpOnly` cookies redacted by default.
+- Mandatory SHA-256 cryptographic verification before extracting any auto-downloaded portable binary; official Microsoft-signed Store package available at `9MSX4TQ9LW9W` (`5.0/5`).
+- Zero browsing telemetry.
 
 ## Links
 - Official Website: https://hamam.shiklikofficial.com/
 - Microsoft Store: https://apps.microsoft.com/detail/9MSX4TQ9LW9W
+- Founding Pro (`v1.x`) Keys: https://hamamstudios.itch.io/hamam-browser
+- Open-Source Benchmark Harness (MIT): https://github.com/ecfc2015/MCP-BrowserBench
 - Full Docs & Plugins: https://github.com/ecfc2015/hamam-browser-dev-docs
