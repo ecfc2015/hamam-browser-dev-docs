@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * hamam-browser-mcp — Zero-dependency stdio MCP bridge & auto-launcher for Hamam Browser v1.1.2
+ * hamam-browser-mcp: Zero-dependency stdio MCP bridge & auto-launcher for Hamam Browser v1.1.3
  * Works out of the box with Antigravity, Claude Code (Anthropic), Codex (OpenAI), Cursor, Windsurf & VS Code.
  * License: MIT (Bridge only; Hamam Browser itself is Proprietary Freeware © 2026 Mahmud Hamam / Hamam Tech).
  */
@@ -12,11 +12,11 @@ import os from "node:os";
 import path from "node:path";
 import { spawn, execFileSync } from "node:child_process";
 
-const VERSION = "1.1.2";
+const VERSION = "1.1.3";
 const PORTABLE_ZIP_URL =
-  "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.2/HamamBrowser_v1.1.2_Windows_x64.zip";
+  "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.3/HamamBrowser_v1.1.3_Windows_x64.zip";
 const PORTABLE_ZIP_SHA256 =
-  "0CB3265B7F822094CE6A5E58DACC5DB4416AF0780E0C2F0E63C093E231B3723F";
+  "0B9DC8C374ED04D05265A957FBD80B3D361D33BD49BEEBCECEF9CB3EFB978935";
 
 function parseArgs(argv) {
   const cfg = {
@@ -115,7 +115,7 @@ async function autoDownloadPortableWindows() {
 
   fs.mkdirSync(destDir, { recursive: true });
   const zipPath = path.join(os.tmpdir(), `HamamBrowser_v${VERSION}_Portable_${process.pid}.zip`);
-  log(`Hamam Browser not found locally. Downloading 0.80 MB portable build v${VERSION}...`);
+  log(`Hamam Browser not found locally. Downloading 0.91 MB portable build v${VERSION}...`);
 
   const resp = await fetch(PORTABLE_ZIP_URL, { redirect: "follow" });
   if (!resp.ok) throw new Error(`Download failed: HTTP ${resp.status}`);
