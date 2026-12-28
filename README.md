@@ -1,8 +1,8 @@
-# 🕊️ Hamam Browser v1.1.2 — Official Docs & Downloads (Windows · Linux · Android)
+# 🕊️ Hamam Browser v1.1.3: Official Docs & Downloads (Windows · Linux · Android)
 
-![Hamam Browser v1.1.2 — 0.98 MB Native MCP Browser & Bidirectional AI Hub](./plugins/antigravity/hamam-browser/assets/v100_launch_infographic_EN.png)
+![Hamam Browser v1.1.3: Under-1MB Native MCP Browser & Bidirectional AI Hub](./plugins/antigravity/hamam-browser/assets/v100_launch_infographic_EN.png)
 
-**Hamam Browser** is an ultra-lightweight (**~1.20 MB combined across 3 operating systems** — **0.98 MB** Windows Setup / **0.86 MB** Windows Portable ZIP / **0.09 MB** Linux x64 / **0.16 MB** Android APK) cross-platform browser rated **5.0/5 on Microsoft Store**. Built for maximum speed, low RAM (**-60% 10-tab Private RAM**), **Bidirectional AI & MCP Control** (**18 Native MCP Tools**, **-97.7% BPE tokens**, **Isolated Agent Window w/ 3-Min Auto-Sleep**, **Local TTL/ETag Cache (`cache_ttl_sec`)**, **275 ms local batching**, **5-URL parallel reader**, **6-provider AI hub**, and **Visual Snip → Coding Agent Debug Bundle**), **True Edge-to-Edge HTML5 Fullscreen**, **Live 60 FPS Tab Tear-Off & Magnetic Re-Dock**, **100% free 10-language instant translation**, **450+ Ad & Tracker Shield**, **Local REST API (23 endpoints)**, **Dark Ghost Ephemeral Mode with 1-Click Burn**, **BYOK Telegram Remote Control**, **Scheduled Tasks**, and **Zero-Knowledge AES-256 Encrypted Folder Sync** — with **zero browsing telemetry** and zero account required.
+**Hamam Browser** is a fast, ultra-lightweight (**0.91 MB** Windows Portable ZIP / **1.02 MB** Windows 1-Click Setup / **0.09 MB** Linux x64 / **0.16 MB** Android APK) desktop & AI browser rated **5.0/5 on Microsoft Store**. Built to **Save Tokens (`-97.7%` vs raw HTML/DOM, `~85%` vs Playwright accessibility snapshots)**, **Save RAM (`667.7 MB` 5-tab active / `451.8 MB` 5-tab Adaptive Sleep Working Set)**, and stay **Fast & Secure (`<150 ms` unified launch, millisecond-0 parallel engine pre-warm, `19/19` live security hardening checks passed)** with **19 Native MCP Tools** (`14` unlimited free core + `5` Pro Turbo w/ `15` free/day), **Two-Way Live Agent Control**, **Photo-to-Form AI Autofill**, **Single-Profile Process Unification**, **Local TTL/ETag Cache**, **Pro Split Screen & Collapsible Tab Groups**, **100% free 10-language translation**, **450+ Ad & Tracker Shield**, and **zero browsing telemetry**.
 
 > **🪟 Official Microsoft Store (Windows 10 & 11 — 5.0/5 Rating):** https://apps.microsoft.com/detail/9MSX4TQ9LW9W  
 > **🌐 Official Website & All Downloads:** https://hamam.shiklikofficial.com/  
@@ -17,19 +17,27 @@
 
 ---
 
-## 📦 All 3 Operating Systems in ~1.19 MB Total
+## 📦 All 3 Operating Systems in ~1.15 MB Combined (Portable)
 
 | Platform | Version | Package | Size | Direct Download / Store |
 | :--- | :--- | :--- | :--- | :--- |
-| **Windows 10 & 11 (Store)** | **v1.1.2** | Official Microsoft Store Package (`MSIX`) | **1.34 MB** | [Get it on Microsoft Store](https://apps.microsoft.com/detail/9MSX4TQ9LW9W) |
-| **Windows 10 & 11 (Setup)** | **v1.1.2** | 1-Click Standalone Installer (`EXE`) | **0.98 MB** | [HamamBrowser_Setup.exe](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.2/HamamBrowser_Setup.exe) |
-| **Windows 10 & 11 (Portable)** | **v1.1.2** | Zero-Install Portable Archive (`ZIP`) | **0.86 MB** | [HamamBrowser_v1.1.2_Windows_x64.zip](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.2/HamamBrowser_v1.1.2_Windows_x64.zip) |
+| **Windows 10 & 11 (Store)** | **v1.1.3** | Official Microsoft Store Package (`MSIX`) | **1.39 MB** | [Get it on Microsoft Store](https://apps.microsoft.com/detail/9MSX4TQ9LW9W) |
+| **Windows 10 & 11 (Setup)** | **v1.1.3** | 1-Click Standalone Installer (`EXE`) | **1.02 MB** | [HamamBrowser_Setup.exe](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.3/HamamBrowser_Setup.exe) |
+| **Windows 10 & 11 (Portable)** | **v1.1.3** | Zero-Install Portable Archive (`ZIP`) | **0.91 MB** | [HamamBrowser_v1.1.3_Windows_x64.zip](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.3/HamamBrowser_v1.1.3_Windows_x64.zip) |
 | **Linux x64 (Debian / Ubuntu)** | **v0.8.0** | Native `.deb` & Portable `.tar.gz` | **0.09 MB** | [Linux .deb](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.8.1/HamamBrowser_v0.8.0_Linux_x64.deb) · [Linux .tar.gz](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.8.1/HamamBrowser_v0.8.0_Linux_x64.tar.gz) |
 | **Android 7.0+** | **v0.8.0** | Native Signed Package (`APK`) | **0.16 MB** | [HamamBrowser_v0.8.0_Android.apk](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.8.1/HamamBrowser_v0.8.0_Android.apk) |
 
 ---
 
-## ✨ What's New in v1.1.2 (Single-Profile Unification, Silent Background Agent + Live Control Pill & Local TTL Cache)
+## ✨ What's New in v1.1.3 (19/19 Security Hardening, #1 Multi-Browser RAM & Speed, Two-Way Live Control & Photo Form Autofill)
+
+- **🔒 9-Point Security Fortification (19/19 Live Penetration Checks Passed):** Sealed 128-bit cryptographic closure bridge on `WebView2 postMessage` (blocks untrusted webpage spoofing), mandatory `Host` + `Origin` + `Sec-Fetch-Site` guards with zero CORS headers on `127.0.0.1`, mandatory constant-time token auth on `/` & `/openapi.json`, strict `http/https/hamam` URL allowlisting (`file://` and `javascript:` blocked), media resolver CLI injection fix, TLS 1.2/1.3 only, download filename sanitizer (blocks path traversal & Unicode RLO `\u202E` spoofing) + Windows Mark-of-the-Web (`ZoneId=3`), and removal of `--remote-allow-origins=*`. Zero arbitrary JS `eval` tool exposed on the MCP surface.
+- **⚡ #1 Live 5-Browser Multi-Tab RAM & Instant Page-Load Speed (Windows 11, identical 175 KB SSR workload):**
+  - **5-Tab Physical RAM (`Working Set`):** **667.7 MB** active -> **451.8 MB** with Adaptive Tab Sleep (vs Edge `700.8 MB`, Brave `794.2 MB`, Chrome `888.4 MB`, Firefox `1,052.4 MB`), with zero forced working-set eviction on active renderers so page navigation stays instant.
+  - **Zero-Overhead Personal Browsing:** `<150 ms` unified daily launch, millisecond-0 parallel WebView2 pre-warming, full 60 FPS hardware GPU UI & Spare Renderer readiness, and strict isolation of MCP JSON network capture away from personal browsing tabs.
+- **🤝 Two-Way Live Agent Control (`Tool #19: browser_get_user_messages`):** Pause, resume, or send live steering instructions directly from the Hamam Browser toolbar to your active MCP agent at any moment.
+- **📸 Photo-to-Form AI Autofill & Smart Right-Click Image Saver:** Paste any CV or product photo into the AI Sidekick (supports free Gemini Free / Groq Vision / local Ollama / BYOK keys) to extract structured fields and fill visible web forms automatically with safe pause before Submit; smart 1-click right-click image saving works even on CSS-overlay e-commerce sites with configurable Save-As prompts.
+- **◫ Pro-Grade Split Screen & Collapsible Tab Group Frames:** Minimal glowing drop borders on both URL bars & panes, 100% right-click context menu parity on both panes, active-pane focus indicator, collapsible color-framed tab stacks, and unified 4-game Offline Arcade on connection errors.
 
 - **🛡️ Single-Profile Process Unification (Zero White Screens · Zero Profile Lock Conflicts):** Opening your personal Hamam Browser while an AI coding agent is running in `--headless` MCP mode (or attaching MCP while browsing!) now unifies seamlessly into **1 single process** sharing the warmed WebView2 engine via a per-user ACL named pipe (`<150 ms` open, 100% cookies & logins intact, zero `0x8007139F` errors, zero extra RAM, and MCP restarts never close your personal window!).
 - **🤖 Silent Background Agent (`WS_EX_NOACTIVATE`) + Live `🤖` Control Pill:** AI agents run invisibly off-screen with zero focus stealing and zero tab interruption (`0 MB` idle overhead after 3-min auto-sleep). Your toolbar displays a live `🤖 host` pill whenever an agent is active — click anytime to **👁️ Watch Live**, **🫥 Hide to Silent Background**, or **⏹️ Stop Agent Now**!
@@ -44,7 +52,7 @@
   - Click the Smart Camera button for 3 modes: **Smart Snip (Visible)**, **📜 Full-Page Long Screenshot (up to `16,000px` via native CDP `captureBeyondViewport`)**, or **Quick Copy (`Shift+Click`)**.
   - Built-in zero-dependency annotation toolbar: **✂️ Crop · ✏️ Freehand Pen · ↗️ Arrow · ⬜ Box · 🖍️ Translucent Highlighter · ▓ Redact**, 3 quick colors, **`Ctrl+Z` Undo (20 steps)**, and smooth Fit-Width vertical scrolling before saving, copying, or sending straight to your AI Agent!
 - **⚡ Scoped Turbo Mode & Address Bar Indicator:** Agent `turbo: true` calls now automatically restore your browser's prior Turbo state in `finally` so manual browsing never loses images, plus a 1-click amber `⚡ Turbo (No Images) ✕` pill in the address bar whenever manual Turbo Mode is active.
-- **⚡ Ultra-Fast Bidirectional MCP Engine (`18 Native MCP Tools` / `23 REST Endpoints`):**
+- **⚡ Ultra-Fast Bidirectional MCP Engine (`19 Native MCP Tools` / `25 REST Endpoints`):**
   - **Single-Round-Trip `browser_navigate`:** Pass `include_markdown: true` and/or `include_dom_map: true` to navigate and read clean LLM-ready Markdown & interactive selectors in **1 single call** (default settle `250 ms`).
   - **`browser_batch` (`~275 ms` Multi-Step Engine):** Execute up to 20 browser steps (`navigate`, `wait_for_selector`, `click`, `type`, `get_markdown`, `get_dom_map`, `extract_selector`, `get_console_logs`, `get_cookies`, `sleep`) locally inside Hamam Browser in **ONE round-trip**.
   - **`browser_read_many` (5-URL Parallel Reader):** Read clean Markdown from up to 5 URLs concurrently with **`0 MB` extra WebView RAM**.
@@ -53,7 +61,7 @@
   - Native **Anthropic Claude (Chat + Vision)** plus 1-click DPAPI-encrypted presets for **OpenRouter (200+ Models)**, **Groq (Free 500 tok/s)**, **DeepSeek**, **OpenAI**, **Gemini**, and **Local Ollama**.
   - **Smart Snip (`Alt+S` / `📷`):** Crop any UI bug or product → send directly to **Cheapest Price Agent**, **Explain & Fix Error**, **OCR & Translate**, **Google Lens**, or **`💻 Copy Debug Bundle for Coding Agent`** (saves PNG + URL + live console errors to clipboard ready to paste into your IDE agent!).
 - **💛 Fair Forever-Free Core + `Founding Pro (v1.x)`:**
-  - **100% Free & Unlimited Forever:** Full desktop browser + all **13 core MCP tools** (`navigate`, `get_markdown`, `get_dom_map`, `extract_selector`, `click`, `type`, `input`, `upload_file`, `screenshot`, `get_json_network`, `pause_for_human`, `save_image`, `wait_for_selector`).
+  - **100% Free & Unlimited Forever:** Full desktop browser + all **14 core MCP tools** (`navigate`, `get_markdown`, `get_dom_map`, `extract_selector`, `click`, `type`, `input`, `upload_file`, `screenshot`, `get_json_network`, `pause_for_human`, `save_image`, `wait_for_selector`, `get_user_messages`).
   - **5 Pro Turbo MCP Tools** (`browser_batch`, `browser_read_many`, `browser_tabs`, `browser_get_console_logs`, `browser_get_cookies`): **15 free calls/day forever** (resets daily at `00:00 UTC`), or unlock **unlimited Pro Turbo MCP across all `v1.x` updates** with a **\$19 one-time `Founding Pro (v1.x)` license** (first 100 supporters only · no subscription · 100% offline signed key on [itch.io](https://hamamstudios.itch.io/hamam-browser)).
 - **🪟 Live 60 FPS Tab Tear-Off & Magnetic Re-Dock (`Same-Process ~35ms`) & WebAuthn/Passkey Support:**
   - Drag any tab horizontally to reorder live with a sleek floating tab pill.
@@ -82,17 +90,17 @@ Instead of bundling a duplicated 300 MB rendering runtime inside every installer
 
 ## ⚡ Why Power Users, Developers & AI Agents Use Hamam Browser
 
-| Capability | Hamam Browser v1.1.2 |
+| Capability | Hamam Browser v1.1.3 |
 | :--- | :--- |
-| **Package Size** | **0.98 MB** Windows Setup / **0.86 MB** Portable ZIP / **0.09 MB** Linux / **0.16 MB** Android |
+| **Package Size** | **0.91 MB** Portable ZIP / **1.02 MB** Windows Setup / **0.09 MB** Linux / **0.16 MB** Android |
 | **Live Tab Tear-Off & Re-Dock** | Instant `~35ms` same-process detach at 60 FPS + emerald magnetic merge into Tab Strip, Split Pane, or URL Bar (zero duplication) |
 | **450+ Ad & Tracker Shield** | Built-in zero-config network & cosmetic blocker + 1-click per-site whitelist |
-| **True Tab Sleep & RAM Guardian** | Sleeps inactive tabs while preserving exact scroll position & SPA URLs (**-60% 10-tab Private RAM**) |
-| **100% Free Translation (10 Langs)** | Instant highlight translation card + full-page in-place translate (`Alt+T`) with live language switcher — zero API key |
-| **Bidirectional AI Hub (BYOK)** | Manual + AI browsing side-by-side (**Anthropic Claude / OpenRouter / Groq / DeepSeek / OpenAI / Gemini / Local Ollama**) + Visual Snip Debug Bundle |
-| **Built-in MCP Server** | Native `JSON-RPC 2.0` at `POST http://127.0.0.1:9229/mcp` (**18 native tools** — 11 unlimited free + 5 Pro Turbo w/ 15 free/day) |
-| **Local HTTP / JSON REST API** | Built-in `127.0.0.1` API (**23 endpoints**) + automatic `GET /openapi.json` (OpenAPI 3.0.3) |
-| **LLM-Ready Markdown & DOM Map** | Converts live rendered pages into clean Markdown & numbered interactive maps (~85% fewer tokens) |
+| **True Tab Sleep & RAM Guardian** | **667.7 MB** 5-tab active -> **451.8 MB** 5-tab Adaptive Sleep Working Set RAM preserving exact scroll & SPA URLs |
+| **100% Free Translation (10 Langs)** | Instant highlight translation card + full-page in-place translate (`Alt+T`) with live language switcher, zero API key |
+| **Bidirectional AI Hub (BYOK)** | Manual + AI browsing side-by-side (**Anthropic Claude / OpenRouter / Groq / DeepSeek / OpenAI / Gemini / Local Ollama**) + Photo-to-Form Autofill + Visual Snip Debug Bundle |
+| **Built-in MCP Server** | Native `JSON-RPC 2.0` at `POST http://127.0.0.1:9229/mcp` (**19 native tools**: 14 unlimited free core + 5 Pro Turbo w/ 15 free/day) |
+| **Local HTTP / JSON REST API** | Built-in `127.0.0.1` API (**25 endpoints**) + automatic `GET /openapi.json` (OpenAPI 3.0.3) |
+| **LLM-Ready Markdown & DOM Map** | Converts live rendered pages into clean Markdown & compact `@id` interactive maps (**-97.7% vs raw HTML/DOM**, **~85% vs accessibility snapshots**) |
 | **Telegram Remote & Scheduler** | Control your browser from your phone via your own BYOK Telegram bot + schedule recurring tasks locally |
 | **Zero-Knowledge AES-256 Sync** | Sync bookmarks & settings through any folder you own with local AES-256 + HMAC-SHA256 encryption — zero cloud servers |
 | **Turbo Mode (`--turbo`)** | Skips heavy images, video, fonts & trackers at the network layer for 3×–5× faster JS rendering & lower RAM |
@@ -104,14 +112,14 @@ Instead of bundling a duplicated 300 MB rendering runtime inside every installer
 
 ## 🚀 1-Line Quickstart
 
-### Windows 10 & 11 (1-Click Setup — `0.98 MB`)
+### Windows 10 & 11 (1-Click Setup: `1.02 MB`)
 ```powershell
-$p="$env:TEMP\HamamBrowser_Setup.exe"; irm "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.2/HamamBrowser_Setup.exe" -OutFile $p; Start-Process $p
+$p="$env:TEMP\HamamBrowser_Setup.exe"; irm "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.3/HamamBrowser_Setup.exe" -OutFile $p; Start-Process $p
 ```
 
-### Windows 10 & 11 (Portable Dev + MCP + Turbo — `0.86 MB`)
+### Windows 10 & 11 (Portable Dev + MCP + Turbo: `0.90 MB`)
 ```powershell
-irm https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.2/HamamBrowser_v1.1.2_Windows_x64.zip -OutFile "$env:TEMP\HamamBrowser.zip"; Expand-Archive "$env:TEMP\HamamBrowser.zip" "$env:LOCALAPPDATA\HamamBrowserDev" -Force; & "$env:LOCALAPPDATA\HamamBrowserDev\HamamBrowser.exe" --dev --mcp --turbo
+irm https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.3/HamamBrowser_v1.1.3_Windows_x64.zip -OutFile "$env:TEMP\HamamBrowser.zip"; Expand-Archive "$env:TEMP\HamamBrowser.zip" "$env:LOCALAPPDATA\HamamBrowserDev" -Force; & "$env:LOCALAPPDATA\HamamBrowserDev\HamamBrowser.exe" --dev --mcp --turbo
 ```
 
 ### Linux x64 (Debian / Ubuntu `.deb` — `0.09 MB`)
@@ -185,8 +193,8 @@ Start Hamam Browser with `--mcp` (or click **Start API & MCP** in Dev Studio `Ct
 ```
 *(If launched with `--api-token=SECRET`, include `"headers": { "Authorization": "Bearer SECRET" }`.)*
 
-**17 Built-in MCP Tools:**
-- **12 Core Tools (Unlimited Free Forever):** `browser_navigate` (single-round-trip `include_markdown` + `include_dom_map`), `browser_get_markdown`, `browser_get_dom_map`, `browser_extract_selector`, `browser_click`, `browser_type`, `browser_screenshot`, `browser_get_json_network`, `browser_pause_for_human`, `browser_save_image`, `browser_wait_for_selector`.
+**19 Built-in MCP Tools:**
+- **14 Core Tools (Unlimited Free Forever):** `browser_navigate` (single-round-trip `include_markdown` + `include_dom_map` + `cache_ttl_sec`), `browser_get_markdown`, `browser_get_dom_map`, `browser_extract_selector`, `browser_click`, `browser_type`, `browser_input`, `browser_screenshot`, `browser_get_json_network`, `browser_pause_for_human`, `browser_save_image`, `browser_wait_for_selector`, `browser_upload_file`, `browser_get_user_messages`.
 - **5 Pro Turbo Tools (`15` Free/Day · Unlimited w/ Founding Pro `v1.x`):** `browser_batch`, `browser_read_many`, `browser_tabs`, `browser_get_console_logs`, `browser_get_cookies`.
 
 ---
@@ -195,7 +203,7 @@ Start Hamam Browser with `--mcp` (or click **Start API & MCP** in Dev Studio `Ct
 
 | Flag | Example | Description |
 | :--- | :--- | :--- |
-| `--mcp` | `--mcp` | Enables the built-in Local REST API (23 endpoints) & Native MCP server (17 tools) on default port `9229` |
+| `--mcp` | `--mcp` | Enables the built-in Local REST API (25 endpoints) & Native MCP server (19 tools) on default port `9229` |
 | `--api-port=PORT` | `--api-port=9229` | Starts the loopback-only (`127.0.0.1`) REST API + MCP server on `PORT` (also `--mcp-port=PORT`) |
 | `--api-token=SECRET` | `--api-token=mysecret` | Requires `Authorization: Bearer mysecret` or `X-Hamam-Token: mysecret` on all requests |
 | `--headless` | `--headless` | Runs cleanly in the background with no visible taskbar window |
@@ -230,8 +238,8 @@ Start Hamam Browser with `--mcp` (or click **Start API & MCP** in Dev Studio `Ct
 
 | File | Version | Size | SHA-256 |
 | :--- | :--- | :--- | :--- |
-| `HamamBrowser_Setup.exe` | **v1.1.2** | `0.98 MB` (`1,027,072` B) | `705752EDB100E1AB3EC70DEF2EB97048A87F6CB539A4C41C8D6EFF576C7AF76D` |
-| `HamamBrowser_v1.1.2_Windows_x64.zip` | **v1.1.2** | `0.86 MB` (`903,683` B) | `0CB3265B7F822094CE6A5E58DACC5DB4416AF0780E0C2F0E63C093E231B3723F` |
+| `HamamBrowser_Setup.exe` | **v1.1.3** | `1.03 MB` (`1,076,736` B) | `159E0BDC9B79300FB1F1384BD8455791786DA95299797A6C6E631A54737E5770` |
+| `HamamBrowser_v1.1.3_Windows_x64.zip` | **v1.1.3** | `0.91 MB` (`953,333` B) | `0B9DC8C374ED04D05265A957FBD80B3D361D33BD49BEEBCECEF9CB3EFB978935` |
 | `HamamBrowser_v0.8.0_Linux_x64.deb` | **v0.8.0** | `0.09 MB` (`95,188` B) | `9E392D3DEEF7665EC9BD9D5D83F5694DDD4517E839D2D9944BE3AE1590FD50CA` |
 | `HamamBrowser_v0.8.0_Linux_x64.tar.gz` | **v0.8.0** | `0.09 MB` (`98,660` B) | `E95C7830D830669A10AFB1C6708F791474444CCC33D0E638412F22F98ADDCF49` |
 | `HamamBrowser_v0.8.0_Android.apk` | **v0.8.0** | `0.16 MB` (`164,654` B) | `F6B15FD6411A2AB74C1DCF5B4922A6F239E215EFFA478CB7F1B97EA40C65ABA1` |
@@ -240,7 +248,7 @@ Start Hamam Browser with `--mcp` (or click **Start API & MCP** in Dev Studio `Ct
 
 ## 📚 Guides & Examples
 
-- Full REST API (22 Endpoints) & Native MCP (16 Tools) Reference: [`API_AND_MCP.md`](./API_AND_MCP.md)
+- Full REST API (25 Endpoints) & Native MCP (19 Tools) Reference: [`API_AND_MCP.md`](./API_AND_MCP.md)
 - Zero-dependency Python 3 Client: [`examples/python_quickstart.py`](./examples/python_quickstart.py)
 - Zero-dependency Node.js Client: [`examples/node_quickstart.mjs`](./examples/node_quickstart.mjs)
 - PowerShell Client & Examples Guide: [`examples/`](./examples/)
