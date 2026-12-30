@@ -1,12 +1,12 @@
 {
   "name": "hamam-browser",
-  "displayName": "Hamam Browser v1.1.3 (Under-1MB MCP)",
-  "version": "1.1.3",
-  "description": "Under-1MB MCP browser for AI coding agents: 19 native MCP tools (14 free core + 5 Pro Turbo), -97.7% tokens vs raw HTML (~85% vs accessibility snapshots), two-way live control, 174.6 MB 1-tab / 127.1 MB 5-tab RAM.",
+  "displayName": "Hamam Browser v1.1.5 (Native MCP)",
+  "version": "1.1.5",
+  "description": "Featherlight 1.20 MB MCP browser for AI coding agents: 19 native MCP tools with outline/section/no_links narrowing (-96.9% BPE tokens), two-way live control, offline OCR, and 19/19 security hardening.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
-    "Open https://hamam.shiklikofficial.com/ in Hamam Browser Turbo mode and extract clean Markdown",
-    "Inspect live JSON/XHR API responses from a web app using Hamam Browser",
+    "Open https://hamam.shiklikofficial.com/ in Hamam Browser Turbo mode and fetch the headings outline first",
+    "Extract only a single matching section with no_links: true to save tokens",
     "Navigate to a login-gated page and pause for me to sign in safely with browser_pause_for_human"
   ],
   "author": {
