@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ecfc2015/hamam-browser-mcp",
-  "description": "Under-1MB Windows/Linux MCP browser server with 19 native tools (-97.7% BPE tokens vs raw HTML, ~85% vs accessibility snapshots, 174.6 MB 1-tab / 127.1 MB 5-tab RAM, two-way live control, isolated agent window, local TTL/ETag cache, 275ms batching, 5-URL parallel read, compact @id DOM map & Human-in-the-Loop pauses).",
-  "version": "1.1.4",
+  "description": "Featherlight 1.20 MB Windows/Linux native MCP browser server with 19 tools (-96.9% BPE tokens + outline/section/no_links smart narrowing, two-way live control, isolated agent window, local TTL/ETag cache, 275ms batching, 5-URL parallel read, compact @id DOM map, offline OCR & Human-in-the-Loop pauses).",
+  "version": "1.1.5",
   "repository": {
     "url": "https://github.com/ecfc2015/hamam-browser-dev-docs",
     "source": "github"
@@ -11,7 +11,7 @@
     {
       "registryType": "npm",
       "identifier": "hamam-browser-mcp",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "transport": {
         "type": "stdio"
       }

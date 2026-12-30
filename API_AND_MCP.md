@@ -1,4 +1,4 @@
-# 🔌 Hamam Browser v1.1.4: REST API & Native MCP Reference
+# 🔌 Hamam Browser v1.1.5: REST API & Native MCP Reference
 
 Base URL (loopback only): `http://127.0.0.1:9229`  
 OpenAPI 3.0.3 Schema: `GET http://127.0.0.1:9229/openapi.json` (requires token)  
@@ -18,7 +18,7 @@ Authentication is mandatory on all endpoints except zero-metadata `GET /health`.
 | `GET /api/status` | None | Free | Returns version, active URL/title, tab count, RAM MB, Turbo status, CDP port, MCP URL & Pro quota status |
 | `GET /openapi.json` | None | Free | Full OpenAPI 3.0.3 specification |
 | `POST /api/navigate` | `{"url":"https://...","waitMs":250,"turbo":true,"include_markdown":true,"include_dom_map":false,"cache_ttl_sec":0}` | Free | Navigates active tab (or Isolated Agent Window), blocks `file://`/`javascript:`, supports optional local TTL + ETag caching (`cache_ttl_sec`), and optionally returns Markdown & compact `@id` DOM map in **1 round-trip** |
-| `GET /api/markdown` | `?query=&max_chars=8000&offset=0&main_only=true` | Free | Converts live rendered page into clean LLM-ready Markdown (`-97.7%` vs raw HTML, `~85%` vs accessibility snapshots) |
+| `GET /api/markdown` | `?query=&outline=false&section=&no_links=false&max_chars=8000&offset=0&main_only=true` | Free | Converts live rendered page into clean LLM-ready Markdown (`-96.9%` BPE tokens) with **NEW `outline` (headings-only, `-90.4%`), `section` (single heading slice), and `no_links` (strip URL clutter)** |
 | `GET /api/dom-map` | `?filter=&compact=true` | Free | Returns compact `@id` map of visible interactive elements & CSS selectors |
 | `POST /api/extract` | `{"selector":"h1","attribute":"text","all":false}` | Free | Extracts text, HTML, or any attribute matching an `@id` or CSS selector |
 | `POST /api/click` | `{"selector":"@5","text":"","x":null,"y":null}` | Free | Real CDP mouse click via `@id`, CSS selector, visible `text`, or `(x, y)` coordinates + `newly_opened` delta |
@@ -51,14 +51,14 @@ Authentication is mandatory on all endpoints except zero-metadata `GET /health`.
 Hamam Browser implements **JSON-RPC 2.0** over Streamable HTTP at `POST http://127.0.0.1:9229/mcp`:
 
 ### Standard Methods
-- `initialize`: returns `protocolVersion: "2024-11-05"`, `serverInfo: { name: "hamam-browser", version: "1.1.4" }`, `capabilities: { tools: {} }`
+- `initialize`: returns `protocolVersion: "2024-11-05"`, `serverInfo: { name: "hamam-browser", version: "1.1.5" }`, `capabilities: { tools: {} }`
 - `tools/list`: returns all **19 native browser tools** with JSON schemas
 - `tools/call`: executes any tool and returns standard MCP `content` blocks
 
 ### Exposed MCP Tools (19 Total: 14 Core + 5 Pro Turbo)
 **14 Core Tools (100% Free & Unlimited Forever):**
 1. `browser_navigate` (`url`, optional `waitMs`, `turbo`, `include_markdown`, `include_dom_map`, `max_chars`, `cache_ttl_sec`)
-2. `browser_get_markdown` (optional `query`, `max_chars`, `offset`, `main_only`)
+2. `browser_get_markdown` (optional `outline` headings-only, `section` heading filter, `no_links` strip URLs, `query`, `max_chars`, `offset`, `main_only`)
 3. `browser_get_dom_map` (optional `filter`, `format`: `"compact"` default or `"json"`)
 4. `browser_extract_selector` (`selector`, optional `attribute`, `all`)
 5. `browser_click` (optional `selector`, `text`, `x`, `y` + returns `newly_opened` delta)
@@ -85,7 +85,7 @@ Hamam Browser implements **JSON-RPC 2.0** over Streamable HTTP at `POST http://1
   "mcpServers": {
     "hamam-browser": {
       "command": "npx",
-      "args": ["-y", "hamam-browser-mcp@1.1.4", "--headless", "--turbo"]
+      "args": ["-y", "hamam-browser-mcp@1.1.5", "--headless", "--turbo"]
     }
   }
 }
