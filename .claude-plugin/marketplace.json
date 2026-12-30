@@ -5,15 +5,15 @@
     "url": "https://hamam.shiklikofficial.com/"
   },
   "metadata": {
-    "description": "Official plugin marketplace for Hamam Browser v1.1.3: Under-1MB native MCP server (19 tools), Agent Skills, -97.7% tokens vs raw HTML (~85% vs accessibility snapshots) and ultra-low RAM.",
-    "version": "1.1.3"
+    "description": "Official plugin marketplace for Hamam Browser v1.1.5: Featherlight 1.20 MB native MCP server (19 tools + outline/section/no_links narrowing), Agent Skills with Prompt-Injection Guard, -96.9% BPE tokens & ultra-low RAM.",
+    "version": "1.1.5"
   },
   "plugins": [
     {
       "name": "hamam-browser",
       "source": "./",
-      "description": "Under-1MB MCP browser server (19 native tools: 14 free core + 5 Pro Turbo) & Agent Skill for Claude Code: cuts tokens by -97.7% vs raw HTML (~85% vs accessibility snapshots) with two-way live control, TTL cache & Human-in-the-Loop pauses.",
-      "version": "1.1.3",
+      "description": "Featherlight 1.20 MB MCP browser server (19 native tools: 14 free core + 5 Pro Turbo) & Agent Skill for Claude Code: cuts tokens by -96.9% with outline/section/no_links narrowing, two-way live control, TTL cache & Human-in-the-Loop pauses.",
+      "version": "1.1.5",
       "author": {
         "name": "Mahmud Hamam (Hamam Tech)",
         "url": "https://hamam.shiklikofficial.com/"
@@ -21,7 +21,7 @@
       "homepage": "https://hamam.shiklikofficial.com/",
       "repository": "https://github.com/ecfc2015/hamam-browser-dev-docs",
       "license": "MIT",
-      "keywords": ["mcp", "browser", "automation", "lightweight", "privacy", "hamam-browser"]
+      "keywords": ["mcp", "browser", "automation", "lightweight", "privacy", "hamam-browser", "offline-ocr"]
     }
   ]
 }

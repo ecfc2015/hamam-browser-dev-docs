@@ -1,7 +1,7 @@
 {
   "name": "hamam-browser",
-  "version": "1.1.3",
-  "description": "Under-1MB MCP browser server (19 native tools: 14 free core + 5 Pro Turbo, 275ms batching, 5-URL parallel read, two-way live control) & Agent Skill: -97.7% tokens vs raw HTML (~85% vs accessibility snapshots).",
+  "version": "1.1.5",
+  "description": "Featherlight 1.20 MB native MCP browser server (19 tools with outline/section/no_links smart narrowing, 275ms batching, 5-URL parallel read, two-way live control, Prompt-Injection Guard) & Agent Skill: -96.9% BPE tokens.",
   "author": {
     "name": "Mahmud Hamam (Hamam Tech)",
     "url": "https://hamam.shiklikofficial.com/"
@@ -9,5 +9,5 @@
   "homepage": "https://hamam.shiklikofficial.com/",
   "repository": "https://github.com/ecfc2015/hamam-browser-dev-docs",
   "license": "MIT",
-  "keywords": ["mcp", "browser", "automation", "lightweight", "privacy"]
+  "keywords": ["mcp", "browser", "automation", "lightweight", "privacy", "offline-ocr"]
 }
