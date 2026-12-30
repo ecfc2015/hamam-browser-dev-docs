@@ -1,11 +1,12 @@
-# 🕊️ Hamam Browser v1.1.3: Official Docs & Downloads (Windows · Linux · Android)
+# 🕊️ Hamam Browser v1.1.4: Official Docs & Downloads (Windows · Linux · Android)
 
-![Hamam Browser v1.1.3: Under-1MB Native MCP Browser & Bidirectional AI Hub](./plugins/antigravity/hamam-browser/assets/v100_launch_infographic_EN.png)
+![Hamam Browser v1.1.4: Featherlight Native MCP Browser & Bidirectional AI Hub](./plugins/antigravity/hamam-browser/assets/v100_launch_infographic_EN.png)
 
-**Hamam Browser** is a fast, ultra-lightweight (**0.91 MB** Windows Portable ZIP / **1.02 MB** Windows 1-Click Setup / **0.09 MB** Linux x64 / **0.16 MB** Android APK) desktop & AI browser rated **5.0/5 on Microsoft Store**. Built to **Save Tokens (`-97.7%` vs raw HTML/DOM, `~85%` vs Playwright accessibility snapshots)**, **Save RAM (`667.7 MB` 5-tab active / `451.8 MB` 5-tab Adaptive Sleep Working Set)**, and stay **Fast & Secure (`<150 ms` unified launch, millisecond-0 parallel engine pre-warm, `19/19` live security hardening checks passed)** with **19 Native MCP Tools** (`14` unlimited free core + `5` Pro Turbo w/ `15` free/day), **Two-Way Live Agent Control**, **Photo-to-Form AI Autofill**, **Single-Profile Process Unification**, **Local TTL/ETag Cache**, **Pro Split Screen & Collapsible Tab Groups**, **100% free 10-language translation**, **450+ Ad & Tracker Shield**, and **zero browsing telemetry**.
+**Hamam Browser** is a fast, ultra-lightweight (**1.20 MB** Windows Portable ZIP / **1.32 MB** Windows 1-Click Setup / **0.09 MB** Linux x64 / **0.16 MB** Android APK — ~240× smaller than Chrome and ~600× smaller than Edge!) desktop & AI browser rated **5.0/5 on Microsoft Store**. Built to **Save Tokens (`-97.7%` vs raw HTML/DOM, `~85%` vs Playwright accessibility snapshots)**, **Save RAM (`667.7 MB` 5-tab active / `451.8 MB` 5-tab Adaptive Sleep Working Set)**, and stay **Fast & Secure (`<150 ms` unified launch, `19/19` live security hardening checks passed)** with **19 Native MCP Tools** (`14` unlimited free core + `5` Pro Turbo w/ `15` free/day), **100% Offline Windows Native OCR (`Hamam Smart Lens` — `Alt+O`)**, **Pro Bookmarks Center (`Ctrl+Shift+O`)**, **Viewport-First Streaming Full-Page Translation**, **100% Zero-Leak 10-Language UI (`9,114` verified translations)**, **Pro History & Activity Center (`Ctrl+H`)**, **Family Safe Shield + PIN**, **450+ Ad & Tracker Shield**, and **zero browsing telemetry**.
 
 > **🪟 Official Microsoft Store (Windows 10 & 11 — 5.0/5 Rating):** https://apps.microsoft.com/detail/9MSX4TQ9LW9W  
 > **🌐 Official Website & All Downloads:** https://hamam.shiklikofficial.com/  
+> **🔒 Security Architecture & Verification:** [`SECURITY.md`](./SECURITY.md) · [`security.html`](https://hamam.shiklikofficial.com/security.html)  
 > **🤖 AI / LLM Technical Context:** [`llms.txt`](https://hamam.shiklikofficial.com/llms.txt) · [`llms-full.txt`](https://hamam.shiklikofficial.com/llms-full.txt)  
 > **🎬 v1.1.3 Live Demo — Photo-to-Form AI Autofill (YouTube):** https://youtu.be/EkxXdAwYL3c  
 > **🎬 60s Platform Overview Demo (YouTube):** https://youtu.be/H8iFe6j44QI  
@@ -18,19 +19,31 @@
 
 ---
 
-## 📦 All 3 Operating Systems in ~1.15 MB Combined (Portable)
+## 📦 All 3 Operating Systems in ~1.45 MB Combined (Portable)
 
 | Platform | Version | Package | Size | Direct Download / Store |
 | :--- | :--- | :--- | :--- | :--- |
-| **Windows 10 & 11 (Store)** | **v1.1.3** | Official Microsoft Store Package (`MSIX`) | **1.39 MB** | [Get it on Microsoft Store](https://apps.microsoft.com/detail/9MSX4TQ9LW9W) |
-| **Windows 10 & 11 (Setup)** | **v1.1.3** | 1-Click Standalone Installer (`EXE`) | **1.02 MB** | [HamamBrowser_Setup.exe](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.3/HamamBrowser_Setup.exe) |
-| **Windows 10 & 11 (Portable)** | **v1.1.3** | Zero-Install Portable Archive (`ZIP`) | **0.91 MB** | [HamamBrowser_v1.1.3_Windows_x64.zip](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.3/HamamBrowser_v1.1.3_Windows_x64.zip) |
+| **Windows 10 & 11 (Store)** | **v1.1.4** | Official Microsoft Store Package (`MSIX`) | **1.69 MB** | [Get it on Microsoft Store](https://apps.microsoft.com/detail/9MSX4TQ9LW9W) |
+| **Windows 10 & 11 (Setup)** | **v1.1.4** | 1-Click Standalone Installer (`EXE`) | **1.32 MB** | [HamamBrowser_Setup.exe](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.4/HamamBrowser_Setup.exe) |
+| **Windows 10 & 11 (Portable)** | **v1.1.4** | Zero-Install Portable Archive (`ZIP`) | **1.20 MB** | [HamamBrowser_v1.1.4_Windows_x64.zip](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.4/HamamBrowser_v1.1.4_Windows_x64.zip) |
 | **Linux x64 (Debian / Ubuntu)** | **v0.8.0** | Native `.deb` & Portable `.tar.gz` | **0.09 MB** | [Linux .deb](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.8.1/HamamBrowser_v0.8.0_Linux_x64.deb) · [Linux .tar.gz](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.8.1/HamamBrowser_v0.8.0_Linux_x64.tar.gz) |
 | **Android 7.0+** | **v0.8.0** | Native Signed Package (`APK`) | **0.16 MB** | [HamamBrowser_v0.8.0_Android.apk](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.8.1/HamamBrowser_v0.8.0_Android.apk) |
 
 ---
 
-## ✨ What's New in v1.1.3 (19/19 Security Hardening, #1 Multi-Browser RAM & Speed, Two-Way Live Control & Photo Form Autofill)
+## ✨ What's New in v1.1.4 (Offline Smart Lens OCR, Pro Bookmarks Center, Streaming Translation & 100% 10-Language Localization)
+
+- **🔤 Hamam Smart Lens — 100% Offline Windows Native OCR (`Alt+O` & Smart Snip):** Extract text from any webpage, scanned PDF, screenshot crop, or local image file **100% offline** (`0` network traffic, `0` extra DLLs) via Windows 10/11 Native OCR (`ar-SA`, `en-US`, `tr`, and all installed Windows OCR packs) with 1-click **Copy**, **Instant Translate**, **Save to Quick Notes**, or **Send to AI**!
+- **📚 Pro Bookmarks Center (`hamam://bookmarks` · `Ctrl+Shift+O`) & Smart Star Editor (`★` / `Ctrl+D`):** Full folder sidebar with **"Open All in Tabs"**, instant Arabic-normalized search, Drag-to-Reorder on the Bookmarks Bar, Edit Name/URL/Folder dialog, 1-click **Duplicate Bookmark Cleaner**, and standard Netscape **`bookmarks.html` Export & Import** (compatible with Chrome, Edge & Firefox).
+- **🌐 Ultra-Fast Viewport-First Streaming Translation (`Alt+T` & Dynamic Tooltips):** Instant `<5 ms` translating feedback pill, viewport-first progressive DOM painting (visible screen translates first!), segment deduplication, cancellation guard against double-clicks, dual-endpoint 429 fallback, majority-script language detection (never flips language over a single stray word), plus live tooltip & popover translation!
+- **🌍 100% Zero-Leak 10-Language UI (`9,114` Verified Translations):** Complete end-to-end native localization across **English, Arabic (RTL), Turkish, Portuguese (BR), Spanish, German, French, Russian, Chinese, and Hindi** (all menus, tooltips, dialogs, downloads, Bookmarks, History, and live language switching with zero English/Arabic leakage).
+- **🕒 Pro History & Activity Timeline (`hamam://history` · `Ctrl+H`) & Family Safe Shield + PIN:** Local-only searchable history, search log, per-site data cleaner ("Forget Site Completely"), plus opt-in adult-domain & SafeSearch blocker protected by a hashed local PIN.
+- **🏛️ Government / Enterprise Compatibility & Safe Local PDF Handoff:** Opt-in session approval for local e-signing/printer daemons (`https://localhost` / ArkSigner / e-İmza), confirmed external desktop protocol launch (`arksigner://`, `eimza://`, `mailto:`, `zoommtg://`) with dangerous exploit scheme blocklist (`ms-msdt:`, `search-ms:`), direct native `.jnlp`/`.eyp` downloads, and secure double-click `.pdf` file opening into already-running Hamam Browser windows (UNC/EXE strictly blocked).
+- **🔒 Full Security Reference ([`SECURITY.md`](./SECURITY.md)):** Transparent documentation of all `19/19` live security hardening checks, `POST /api/eval` 403 default, shared-profile vs `--profile=agent` isolation, and SHA-256 verification.
+
+---
+
+### Previous Milestone Highlights (`v1.1.3` — Included)
 
 - **🔒 9-Point Security Fortification (19/19 Live Penetration Checks Passed):** Sealed 128-bit cryptographic closure bridge on `WebView2 postMessage` (blocks untrusted webpage spoofing), mandatory `Host` + `Origin` + `Sec-Fetch-Site` guards with zero CORS headers on `127.0.0.1`, mandatory constant-time token auth on `/` & `/openapi.json`, strict `http/https/hamam` URL allowlisting (`file://` and `javascript:` blocked), media resolver CLI injection fix, TLS 1.2/1.3 only, download filename sanitizer (blocks path traversal & Unicode RLO `\u202E` spoofing) + Windows Mark-of-the-Web (`ZoneId=3`), and removal of `--remote-allow-origins=*`. Zero arbitrary JS `eval` tool exposed on the MCP surface.
 - **⚡ #1 Live 5-Browser Multi-Tab RAM & Instant Page-Load Speed (Windows 11, identical 175 KB SSR workload):**
@@ -113,14 +126,14 @@ Instead of bundling a duplicated 300 MB rendering runtime inside every installer
 
 ## 🚀 1-Line Quickstart
 
-### Windows 10 & 11 (1-Click Setup: `1.02 MB`)
+### Windows 10 & 11 (1-Click Setup: `1.32 MB`)
 ```powershell
-$p="$env:TEMP\HamamBrowser_Setup.exe"; irm "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.3/HamamBrowser_Setup.exe" -OutFile $p; Start-Process $p
+$p="$env:TEMP\HamamBrowser_Setup.exe"; irm "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.4/HamamBrowser_Setup.exe" -OutFile $p; Start-Process $p
 ```
 
-### Windows 10 & 11 (Portable Dev + MCP + Turbo: `0.90 MB`)
+### Windows 10 & 11 (Portable Dev + MCP + Turbo: `1.20 MB`)
 ```powershell
-irm https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.3/HamamBrowser_v1.1.3_Windows_x64.zip -OutFile "$env:TEMP\HamamBrowser.zip"; Expand-Archive "$env:TEMP\HamamBrowser.zip" "$env:LOCALAPPDATA\HamamBrowserDev" -Force; & "$env:LOCALAPPDATA\HamamBrowserDev\HamamBrowser.exe" --dev --mcp --turbo
+irm https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.4/HamamBrowser_v1.1.4_Windows_x64.zip -OutFile "$env:TEMP\HamamBrowser.zip"; Expand-Archive "$env:TEMP\HamamBrowser.zip" "$env:LOCALAPPDATA\HamamBrowserDev" -Force; & "$env:LOCALAPPDATA\HamamBrowserDev\HamamBrowser.exe" --dev --mcp --turbo
 ```
 
 ### Linux x64 (Debian / Ubuntu `.deb` — `0.09 MB`)
@@ -152,10 +165,11 @@ curl -X POST http://127.0.0.1:9229/mcp -H "Content-Type: application/json" -d "{
 
 **Save ~85% of your AI browser tokens & ~400 MB of disk space** using our zero-dependency MIT stdio bridge ([`packages/hamam-browser-mcp`](./packages/hamam-browser-mcp)):
 
-- **Claude Code (Anthropic) — 1-Line MCP CLI:**
+- **Claude Code (Anthropic) — 1-Line MCP CLI (Pinned Version):**
   ```bash
-  claude mcp add hamam-browser -- npx -y hamam-browser-mcp --headless --turbo
+  claude mcp add hamam-browser -- npx -y hamam-browser-mcp@1.1.4 --headless --turbo
   ```
+  *(Note: without `--profile`, the bridge shares your running Hamam profile over a per-user ACL pipe inside an isolated agent window. For strict session isolation, add `--profile=agent --visible --no-auto-install`.)*
 - **Claude Code (Anthropic) — Official Plugin Marketplace (MCP + Agent Skill):**
   ```text
   /plugin marketplace add ecfc2015/hamam-browser-dev-docs
@@ -163,7 +177,7 @@ curl -X POST http://127.0.0.1:9229/mcp -H "Content-Type: application/json" -d "{
   ```
 - **OpenAI Codex CLI:**
   ```bash
-  codex mcp add hamam-browser -- npx -y hamam-browser-mcp --headless --turbo
+  codex mcp add hamam-browser -- npx -y hamam-browser-mcp@1.1.4 --headless --turbo
   ```
 - **Google Antigravity — Official Plugin Bundle (MCP + `SKILL.md` + Rules):**
   Copy [`plugins/antigravity/hamam-browser/`](./plugins/antigravity/hamam-browser/) into `%USERPROFILE%\.gemini\config\plugins\hamam-browser\` (Windows) or `~/.gemini/config/plugins/hamam-browser/` (Linux).
@@ -239,8 +253,9 @@ Start Hamam Browser with `--mcp` (or click **Start API & MCP** in Dev Studio `Ct
 
 | File | Version | Size | SHA-256 |
 | :--- | :--- | :--- | :--- |
-| `HamamBrowser_Setup.exe` | **v1.1.3** | `1.03 MB` (`1,076,736` B) | `159E0BDC9B79300FB1F1384BD8455791786DA95299797A6C6E631A54737E5770` |
-| `HamamBrowser_v1.1.3_Windows_x64.zip` | **v1.1.3** | `0.91 MB` (`953,333` B) | `0B9DC8C374ED04D05265A957FBD80B3D361D33BD49BEEBCECEF9CB3EFB978935` |
+| `HamamBrowser_v1.1.4_Setup.exe` / `HamamBrowser_Setup.exe` | **v1.1.4** | `1.32 MB` (`1,380,864` B) | `C4D8EDE3154BFBB990B2961CF0E53295A9E7F8E7678B1D40F121A95E56C5F911` |
+| `HamamBrowser_v1.1.4_Windows_x64.zip` | **v1.1.4** | `1.20 MB` (`1,257,384` B) | `1419C909A409DCCEE691EEACA590C36A2EA41B0D5D5DA0D5CA386838B981100F` |
+| `HamamBrowser_v1.1.4_x64_StoreReady.msix` | **v1.1.4** | `1.69 MB` (`1,774,777` B) | `16F1296972B536A44490CF8151FEEF222ED4EDEC415456D2E850FF5B02450710` |
 | `HamamBrowser_v0.8.0_Linux_x64.deb` | **v0.8.0** | `0.09 MB` (`95,188` B) | `9E392D3DEEF7665EC9BD9D5D83F5694DDD4517E839D2D9944BE3AE1590FD50CA` |
 | `HamamBrowser_v0.8.0_Linux_x64.tar.gz` | **v0.8.0** | `0.09 MB` (`98,660` B) | `E95C7830D830669A10AFB1C6708F791474444CCC33D0E638412F22F98ADDCF49` |
 | `HamamBrowser_v0.8.0_Android.apk` | **v0.8.0** | `0.16 MB` (`164,654` B) | `F6B15FD6411A2AB74C1DCF5B4922A6F239E215EFFA478CB7F1B97EA40C65ABA1` |
@@ -249,6 +264,7 @@ Start Hamam Browser with `--mcp` (or click **Start API & MCP** in Dev Studio `Ct
 
 ## 📚 Guides & Examples
 
+- Security Architecture & Verification: [`SECURITY.md`](./SECURITY.md)
 - Full REST API (25 Endpoints) & Native MCP (19 Tools) Reference: [`API_AND_MCP.md`](./API_AND_MCP.md)
 - Zero-dependency Python 3 Client: [`examples/python_quickstart.py`](./examples/python_quickstart.py)
 - Zero-dependency Node.js Client: [`examples/node_quickstart.mjs`](./examples/node_quickstart.mjs)

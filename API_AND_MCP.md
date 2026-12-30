@@ -1,4 +1,4 @@
-# 🔌 Hamam Browser v1.1.3: REST API & Native MCP Reference
+# 🔌 Hamam Browser v1.1.4: REST API & Native MCP Reference
 
 Base URL (loopback only): `http://127.0.0.1:9229`  
 OpenAPI 3.0.3 Schema: `GET http://127.0.0.1:9229/openapi.json` (requires token)  
@@ -51,7 +51,7 @@ Authentication is mandatory on all endpoints except zero-metadata `GET /health`.
 Hamam Browser implements **JSON-RPC 2.0** over Streamable HTTP at `POST http://127.0.0.1:9229/mcp`:
 
 ### Standard Methods
-- `initialize`: returns `protocolVersion: "2024-11-05"`, `serverInfo: { name: "hamam-browser", version: "1.1.3" }`, `capabilities: { tools: {} }`
+- `initialize`: returns `protocolVersion: "2024-11-05"`, `serverInfo: { name: "hamam-browser", version: "1.1.4" }`, `capabilities: { tools: {} }`
 - `tools/list`: returns all **19 native browser tools** with JSON schemas
 - `tools/call`: executes any tool and returns standard MCP `content` blocks
 
@@ -85,9 +85,9 @@ Hamam Browser implements **JSON-RPC 2.0** over Streamable HTTP at `POST http://1
   "mcpServers": {
     "hamam-browser": {
       "command": "npx",
-      "args": ["-y", "hamam-browser-mcp@1.1.3", "--headless", "--turbo"]
+      "args": ["-y", "hamam-browser-mcp@1.1.4", "--headless", "--turbo"]
     }
   }
 }
 ```
-*(For strict profile isolation from personal sign-ins, add `"--profile=agent"`, `"--visible"`, and `"--no-auto-install"`.)*
+*(Without `--profile`, the bridge attaches to an already-running Hamam profile over a per-user Windows ACL pipe inside an isolated background agent window. For strict cookie/session isolation from personal sign-ins, add `"--profile=agent"`, `"--visible"`, and `"--no-auto-install"`. See [`SECURITY.md`](./SECURITY.md) for the full 19/19 security architecture.)*
