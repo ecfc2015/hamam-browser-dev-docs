@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * hamam-browser-mcp: Zero-dependency stdio MCP bridge & auto-launcher for Hamam Browser v1.1.3
+ * hamam-browser-mcp: Zero-dependency stdio MCP bridge & auto-launcher for Hamam Browser v1.1.5
  * Works out of the box with Antigravity, Claude Code (Anthropic), Codex (OpenAI), Cursor, Windsurf & VS Code.
  * License: MIT (Bridge only; Hamam Browser itself is Proprietary Freeware © 2026 Mahmud Hamam / Hamam Tech).
  */
@@ -12,11 +12,11 @@ import os from "node:os";
 import path from "node:path";
 import { spawn, execFileSync } from "node:child_process";
 
-const VERSION = "1.1.4";
+const VERSION = "1.1.5";
 const PORTABLE_ZIP_URL =
-  "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.4/HamamBrowser_v1.1.4_Windows_x64.zip";
+  "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.5/HamamBrowser_v1.1.5_Windows_x64.zip";
 const PORTABLE_ZIP_SHA256 =
-  "1419C909A409DCCEE691EEACA590C36A2EA41B0D5D5DA0D5CA386838B981100F";
+  "9631BAD0A7F523D8D4A0E034E60E4C1A37A37250E3F7949312AA00ABDC4D45DD";
 
 function parseArgs(argv) {
   const cfg = {
@@ -56,7 +56,7 @@ const cfg = parseArgs(process.argv.slice(2));
 
 if (cfg.showHelp) {
   process.stderr.write(
-    `hamam-browser-mcp v${VERSION} — Ultra-lightweight (0.91 MB) MCP Browser Bridge\n` +
+    `hamam-browser-mcp v${VERSION} — Featherlight (1.20 MB) Native MCP Browser Bridge\n` +
       `Usage: npx -y hamam-browser-mcp [options]\n\n` +
       `Options:\n` +
       `  --port=PORT        Localhost MCP port (default: 9229)\n` +
