@@ -12,11 +12,11 @@ import os from "node:os";
 import path from "node:path";
 import { spawn, execFileSync } from "node:child_process";
 
-const VERSION = "1.1.3";
+const VERSION = "1.1.4";
 const PORTABLE_ZIP_URL =
-  "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.3/HamamBrowser_v1.1.3_Windows_x64.zip";
+  "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.4/HamamBrowser_v1.1.4_Windows_x64.zip";
 const PORTABLE_ZIP_SHA256 =
-  "0B9DC8C374ED04D05265A957FBD80B3D361D33BD49BEEBCECEF9CB3EFB978935";
+  "1419C909A409DCCEE691EEACA590C36A2EA41B0D5D5DA0D5CA386838B981100F";
 
 function parseArgs(argv) {
   const cfg = {
