@@ -1,8 +1,8 @@
-# 🕊️ hamam-browser-mcp (`v1.1.3`)
+# 🕊️ hamam-browser-mcp (`v1.1.4`)
 
-**Save Tokens (-97.7% vs raw HTML · ~85% vs accessibility snapshots) · Save RAM (174.6 MB 1-tab / 127.1 MB 5-tab sleep) · Fast & Under 1 MB**
+**Save Tokens (-97.7% vs raw HTML · ~85% vs accessibility snapshots) · Save RAM · 19/19 Security Hardened**
 
-Connect **Hamam Browser (`v1.1.3`)** directly to **Antigravity**, **Claude Code (Anthropic)**, **Codex (OpenAI)**, **Cursor**, **Windsurf**, and **VS Code** in one command.
+Connect **Hamam Browser (`v1.1.4`)** directly to **Antigravity**, **Claude Code (Anthropic)**, **Codex (OpenAI)**, **Cursor**, **Windsurf**, and **VS Code** in one command.
 
 Zero external npm dependencies. Auto-launches (and on Windows optionally auto-downloads & SHA-256 verifies) Hamam Browser's built-in loopback-only (`127.0.0.1`) MCP server with **19 native browser tools**, **two-way live human control**, **optional local TTL + ETag caching (`cache_ttl_sec`)**, **single-round-trip batching (`275 ms`)**, **5-URL parallel reader (`0 MB` extra RAM)**, **Turbo media-free mode**, and **Human-in-the-Loop pauses**.
 
@@ -10,18 +10,18 @@ Zero external npm dependencies. Auto-launches (and on Windows optionally auto-do
 
 ### Claude Code (Anthropic)
 ```bash
-claude mcp add hamam-browser -- npx -y hamam-browser-mcp@1.1.3 --headless --turbo
+claude mcp add hamam-browser -- npx -y hamam-browser-mcp@1.1.4 --headless --turbo
 ```
 *(Or via the official plugin marketplace: `/plugin marketplace add ecfc2015/hamam-browser-dev-docs` then `/plugin install hamam-browser@hamam-browser-dev-docs`)*
 
 ### OpenAI Codex CLI
 ```bash
-codex mcp add hamam-browser -- npx -y hamam-browser-mcp@1.1.3 --headless --turbo
+codex mcp add hamam-browser -- npx -y hamam-browser-mcp@1.1.4 --headless --turbo
 ```
 
 ### Isolated Profile Mode (Recommended for Maximum Profile Isolation)
 ```bash
-npx -y hamam-browser-mcp@1.1.3 --profile=agent --visible --no-auto-install
+npx -y hamam-browser-mcp@1.1.4 --profile=agent --visible --no-auto-install
 ```
 
 ### Antigravity / Cursor / Windsurf / VS Code (`mcp_config.json`)
@@ -30,7 +30,7 @@ npx -y hamam-browser-mcp@1.1.3 --profile=agent --visible --no-auto-install
   "mcpServers": {
     "hamam-browser": {
       "command": "npx",
-      "args": ["-y", "hamam-browser-mcp@1.1.3", "--headless", "--turbo"]
+      "args": ["-y", "hamam-browser-mcp@1.1.4", "--headless", "--turbo"]
     }
   }
 }
