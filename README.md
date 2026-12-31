@@ -2,7 +2,7 @@
 
 ![Hamam Browser v1.1.6: Featherlight 1.2 MB Native MCP Browser, Smart Page Narrowing & Offline OCR](./plugins/antigravity/hamam-browser/assets/v115_launch_infographic_EN.png)
 
-**Hamam Browser** is a fast, featherlight (**1.24 MB** Windows Portable ZIP / **1.35 MB** Windows 1-Click Setup / **0.09 MB** Linux x64 / **0.16 MB** Android APK — ~240× smaller than Chrome and ~600× smaller than Edge!) desktop & AI browser rated **5.0/5 on Microsoft Store**. Built to **Save Tokens (`-96.9%` BPE vs raw HTML/DOM + NEW `outline`/`section`/`no_links` smart page narrowing)**, **Save RAM (`667.7 MB` 5-tab active / `451.8 MB` 5-tab Adaptive Sleep Working Set)**, and stay **Fast & Secure (`<150 ms` unified launch, `19/19` live security hardening checks passed + Untrusted-Content Prompt-Injection Guard)** with **19 Native MCP Tools** (`14` unlimited free core + `5` Pro Turbo w/ `15` free/day), **100% Offline Windows Native OCR (`Hamam Smart Lens` — `Alt+O`)**, **Pro Bookmarks Center (`Ctrl+Shift+O`)**, **Viewport-First Streaming Full-Page Translation**, **100% Zero-Leak 10-Language UI (`9,114` verified translations)**, **Pro History & Activity Center (`Ctrl+H`)**, **Family Safe Shield + PIN**, **450+ Ad & Tracker Shield**, and **zero browsing telemetry**.
+**Hamam Browser** is a fast, featherlight (**1.24 MB** Windows Portable ZIP / **1.35 MB** Windows 1-Click Setup / **0.09 MB** Linux x64 / **0.16 MB** Android APK — ~240× smaller than Chrome and ~600× smaller than Edge!) desktop & AI browser rated **5.0/5 on Microsoft Store**. Built to **Save Tokens (`-96.9%` BPE vs raw HTML/DOM + NEW `outline`/`section`/`no_links` smart page narrowing)**, **Save RAM (`667.7 MB` 5-tab active / `451.8 MB` 5-tab Adaptive Sleep Working Set)**, and stay **Fast & Secure (`<150 ms` unified launch, `19/19` live security hardening checks passed + Untrusted-Content Prompt-Injection Guard)** with **19 Native MCP Tools** (`14` unlimited free core + `5` Pro Turbo w/ `5` free/day), **100% Offline Windows Native OCR (`Hamam Smart Lens` — `Alt+O`)**, **Pro Bookmarks Center (`Ctrl+Shift+O`)**, **Viewport-First Streaming Full-Page Translation**, **100% Zero-Leak 10-Language UI (`9,114` verified translations)**, **Pro History & Activity Center (`Ctrl+H`)**, **Family Safe Shield + PIN**, **450+ Ad & Tracker Shield**, and **zero browsing telemetry**.
 
 > **🪟 Official Microsoft Store (Windows 10 & 11 — 5.0/5 Rating):** https://apps.microsoft.com/detail/9MSX4TQ9LW9W  
 > **🌐 Official Website & All Downloads:** https://hamam.shiklikofficial.com/  
@@ -226,7 +226,7 @@ Start Hamam Browser with `--mcp` (or click **Start API & MCP** in Dev Studio `Ct
 
 **19 Built-in MCP Tools:**
 - **14 Core Tools (Unlimited Free Forever):** `browser_navigate` (single-round-trip `include_markdown` + `include_dom_map` + `cache_ttl_sec`), `browser_get_markdown`, `browser_get_dom_map`, `browser_extract_selector`, `browser_click`, `browser_type`, `browser_input`, `browser_screenshot`, `browser_get_json_network`, `browser_pause_for_human`, `browser_save_image`, `browser_wait_for_selector`, `browser_upload_file`, `browser_get_user_messages`.
-- **5 Pro Turbo Tools (`15` Free/Day · Unlimited w/ Founding Pro `v1.x`):** `browser_batch`, `browser_read_many`, `browser_tabs`, `browser_get_console_logs`, `browser_get_cookies`.
+- **5 Pro Turbo Tools (`5` Free/Day · Unlimited w/ Founding Pro `v1.x`):** `browser_batch`, `browser_read_many`, `browser_tabs`, `browser_get_console_logs`, `browser_get_cookies`.
 
 ---
 
