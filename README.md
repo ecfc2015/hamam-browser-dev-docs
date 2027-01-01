@@ -1,6 +1,6 @@
-# 🕊️ Hamam Browser v1.1.8: Official Docs & Downloads (Windows · Linux · Android)
+# 🕊️ Hamam Browser v1.1.9: Official Docs & Downloads (Windows · Linux · Android)
 
-![Hamam Browser v1.1.8: Featherlight 1.25 MB Native MCP Browser, Portable Shared Runtime & Live Diagnostics](./plugins/antigravity/hamam-browser/assets/v115_launch_infographic_EN.png)
+![Hamam Browser v1.1.9: Featherlight 1.25 MB Native MCP Browser, 3-Stage RAM Guardian & Live Diagnostics](./plugins/antigravity/hamam-browser/assets/v115_launch_infographic_EN.png)
 
 **Hamam Browser** is a fast, featherlight (**1.25 MB** Windows Portable ZIP / **1.37 MB** Windows 1-Click Setup / **0.09 MB** Linux x64 / **0.16 MB** Android APK — ~240× smaller than Chrome and ~600× smaller than Edge!) desktop & AI browser rated **5.0/5 on Microsoft Store**. Built to **Save Tokens (`-96.9%` BPE vs raw HTML/DOM + `outline`/`section`/`no_links` smart page narrowing)**, **Save RAM (`667.7 MB` 5-tab active / `451.8 MB` 5-tab Adaptive Sleep Working Set)**, and stay **Fast, Compatible & Secure (`<150 ms` unified launch, 100% Native Edge `Sec-CH-UA` Cloudflare/OAuth Compatibility, Deadlock-Free New Tabs, `19/19` live security hardening checks passed + Untrusted-Content Prompt-Injection Guard)** with **19 Native MCP Tools** (`14` unlimited free core + `5` Pro Turbo w/ `5` free/day), **1,200-Line Live Diagnostic Log (`Ctrl+Shift+L`)**, **100% Offline Windows Native OCR (`Hamam Smart Lens` — `Alt+O`)**, **Pro Bookmarks Center (`Ctrl+Shift+O`)**, **Viewport-First Streaming Full-Page Translation**, **100% Zero-Leak 10-Language UI (`9,114` verified translations)**, **Pro History & Activity Center (`Ctrl+H`)**, **Family Safe Shield + PIN**, **450+ Ad & Tracker Shield**, and **zero browsing telemetry**.
 
@@ -24,17 +24,29 @@
 
 | Platform | Version | Package | Size | Direct Download / Store |
 | :--- | :--- | :--- | :--- | :--- |
-| **Windows 10 & 11 (Store)** | **v1.1.8** | Official Microsoft Store Package (`MSIX`) | **1.75 MB** | [Get it on Microsoft Store](https://apps.microsoft.com/detail/9MSX4TQ9LW9W) |
-| **Windows 10 & 11 (Setup)** | **v1.1.8** | 1-Click Standalone Installer (`EXE`) | **1.37 MB** | [HamamBrowser_Setup.exe](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.8/HamamBrowser_Setup.exe) |
-| **Windows 10 & 11 (Portable)** | **v1.1.8** | Zero-Install Portable Archive (`ZIP`) | **1.25 MB** | [HamamBrowser_v1.1.8_Windows_x64.zip](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.8/HamamBrowser_v1.1.8_Windows_x64.zip) |
+| **Windows 10 & 11 (Store)** | **v1.1.9** | Official Microsoft Store Package (`MSIX`) | **1.75 MB** | [Get it on Microsoft Store](https://apps.microsoft.com/detail/9MSX4TQ9LW9W) |
+| **Windows 10 & 11 (Setup)** | **v1.1.9** | 1-Click Standalone Installer (`EXE`) | **1.37 MB** | [HamamBrowser_Setup.exe](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.9/HamamBrowser_Setup.exe) |
+| **Windows 10 & 11 (Portable)** | **v1.1.9** | Zero-Install Portable Archive (`ZIP`) | **1.25 MB** | [HamamBrowser_v1.1.9_Windows_x64.zip](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.9/HamamBrowser_v1.1.9_Windows_x64.zip) |
 | **Linux x64 (Debian / Ubuntu)** | **v0.8.0** | Native `.deb` & Portable `.tar.gz` | **0.09 MB** | [Linux .deb](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.8.1/HamamBrowser_v0.8.0_Linux_x64.deb) · [Linux .tar.gz](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.8.1/HamamBrowser_v0.8.0_Linux_x64.tar.gz) |
 | **Android 7.0+** | **v0.8.0** | Native Signed Package (`APK`) | **0.16 MB** | [HamamBrowser_v0.8.0_Android.apk](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.8.1/HamamBrowser_v0.8.0_Android.apk) |
 
 ---
 
-## ✨ What's New in v1.1.8 (Portable / RAMDisk Shared Runtime & Stripped Windows 10 Auto-Fallback — Community Feedback!)
+## ✨ What's New in v1.1.9 (3-Stage RAM Guardian, 32-Tab Battle-Tested Stability & Faster MCP Bridge!)
 
-- **📁 Shared Parent `..\webview\` & `..\Data\` Portable Upgrades (Zero Copying Between Releases!):** Portable and RAMDisk users can now keep ONE trimmed `webview\` folder (plus optional `portable.ini` + `Data\`) in a parent folder (e.g. `R:\Hamam\webview\`) and simply extract each new release ZIP into its own subfolder (`R:\Hamam\HamamBrowser_v1.1.8_Windows_x64\`) — Hamam automatically detects `..\webview\`, `..\WebView2\`, `..\WebView2Fixed\`, `..\FixedRuntime\`, and `..\portable.ini` without re-copying hundreds of MBs!
+- **🧠 3-Stage Adaptive RAM Guardian (`0 ms` Lossless Soft-Suspend + Automatic Deep-Hibernate):**
+  - **Stage 1:** Background tabs enter lossless `TrySuspendAsync` (`0 ms` instant wake, zero reload) after `25–45s`, silencing SPA/YouTube polling immediately.
+  - **Stage 2:** When total RAM exceeds the user's RAM Guard limit (default `1,600 MB`), Hamam automatically upgrades soft-suspended background tabs to **deep hibernation (`0 MB` per tab)** — battle-tested live with **32 concurrent heavy tabs** (`23` deep-hibernated cleanly, `0` crashes, `0` freezes!).
+  - **Stage 3 (Smart Audio & Muted Tab Guard):** Muted background tabs (`🔇`) are now eligible for sleep instead of holding RAM forever, while a single active background music/podcast tab stays 100% protected; under extreme `>2×` RAM pressure with multiple simultaneous background audio tabs, only the newest audio tab stays active while excess background video tabs hibernate cleanly.
+- **⚡ Faster MCP Bridge (`-100 ms/call`) & Headless Agent RAM Hygiene:** `hamam-browser-mcp@1.1.9` caches local server health for `15s` with instant automatic reconnect on disconnect, cutting redundant `GET /api/status` round-trips. `--headless --mcp` starts on a lightweight `about:blank` (`~40 ms`, `~203 MB` RAM) without restoring personal tabs off-screen, auto-reaps idle agent tabs after 3 minutes (capped at 4 concurrent sessions), and logs accurate live `AgentTabs` counts across sibling windows.
+- **📚 5.3× Faster Bookmarks Center (`197 ms`) & Reliable Back-Navigation:** `hamam://bookmarks` now paints letter badges immediately and hydrates favicons asynchronously (`1,051 ms` -> `197 ms`), and pressing **Back (`←`)** to `hamam://bookmarks` or `hamam://history` keeps all clicks responsive.
+- **🩺 Richer & Safer Live Diagnostics (`Ctrl+Shift+L`):** `NavFail` now logs exact `http=` status codes (distinguishing single-site errors like `404`/`526` from offline state), skips wasteful auto-retries on definitive `400–501` responses, scrubs URL-encoded OAuth secrets (`%26state%3D`, `%26code_challenge%3D`, `session_code`, `client_data`, `nonce`), and prevents duplicate Google Ad (`aclk`) tab loads.
+
+---
+
+### Included Milestone Highlights (`v1.1.8`)
+
+- **📁 Shared Parent `..\webview\` & `..\Data\` Portable Upgrades (Zero Copying Between Releases!):** Portable and RAMDisk users can now keep ONE trimmed `webview\` folder (plus optional `portable.ini` + `Data\`) in a parent folder (e.g. `R:\Hamam\webview\`) and simply extract each new release ZIP into its own subfolder (`R:\Hamam\HamamBrowser_v1.1.9_Windows_x64\`) — Hamam automatically detects `..\webview\`, `..\WebView2\`, `..\WebView2Fixed\`, `..\FixedRuntime\`, and `..\portable.ini` without re-copying hundreds of MBs!
 - **🛟 Automatic `EdgeWebView` / `EdgeCore` Disk Fallback for Stripped Windows 10 / LTSC:** If Windows WebView2 registry keys or `MicrosoftEdgeUpdate.exe` were removed (causing the Evergreen installer to say "already installed" while apps fail to locate it), Hamam now falls back automatically to the newest versioned `msedgewebview2.exe` + `msedge.dll` found in `EdgeWebView\Application\` or `EdgeCore\` on disk — zero redundant 2 GB re-downloads!
 - **📂 CLI `--webview2-dir=<path>`, `webview.path` Pointer & 1-Click Local Folder Picker:** Launch directly against any custom/RAMDisk runtime with `--webview2-dir=R:\webview` (or `--runtime-dir=`), save a 1-line `webview.path` pointer file, or click **Select Local Folder...** right inside the missing-runtime dialog. Live Diagnostics (`Ctrl+Shift+L`) now logs the exact resolved runtime source (`CLI`, `Local`, `Parent ..\webview`, `Evergreen`, or `Disk Fallback`).
 - **🧼 Installer Splash Polish:** Fixed legacy version text in `HamamBrowser_Setup.exe` splash window so it dynamically displays `v1.1.8`.
@@ -288,9 +300,9 @@ Start Hamam Browser with `--mcp` (or click **Start API & MCP** in Dev Studio `Ct
 
 | File | Version | Size | SHA-256 |
 | :--- | :--- | :--- | :--- |
-| `HamamBrowser_v1.1.7_Setup.exe` / `HamamBrowser_Setup.exe` | **v1.1.7** | `1.37 MB` (`1,434,112` B) | `4EAF0EC2171830AB04234D3986CB3E0540BA88B8C60764F4CE805F7567806B34` |
-| `HamamBrowser_v1.1.7_Windows_x64.zip` | **v1.1.7** | `1.25 MB` (`1,310,359` B) | `C87AAA336D4ECD85955F8A89475A7328F56AB44DCCF230BBAFA277825D72D1DB` |
-| `HamamBrowser_v1.1.7_x64_StoreReady.msix` | **v1.1.7** | `1.74 MB` (`1,827,388` B) | `0367667241F0923D715557FF4A9FD11776C5E8ED1B52E87DE979EBCE1517E8E2` |
+| `HamamBrowser_v1.1.9_Setup.exe` / `HamamBrowser_Setup.exe` | **v1.1.9** | `1.37 MB` (`1,437,696` B) | `7407A134124B7CADB02A098194C58D118C3B970BD9A6FAB5A7A5B2D6C456E6BD` |
+| `HamamBrowser_v1.1.9_Windows_x64.zip` | **v1.1.9** | `1.25 MB` (`1,314,176` B) | `0E7B089770D031A6E684243E8253B36E07EA7FCBA85FAA7E5A5A13A225DB5D50` |
+| `HamamBrowser_v1.1.9_x64_StoreReady.msix` | **v1.1.9** | `1.75 MB` (`1,834,560` B) | `648E44EB091386A4533E77B0F2981BEC159369F40000958903934E97227A9657` |
 | `HamamBrowser_v0.8.0_Linux_x64.deb` | **v0.8.0** | `0.09 MB` (`95,188` B) | `9E392D3DEEF7665EC9BD9D5D83F5694DDD4517E839D2D9944BE3AE1590FD50CA` |
 | `HamamBrowser_v0.8.0_Linux_x64.tar.gz` | **v0.8.0** | `0.09 MB` (`98,660` B) | `E95C7830D830669A10AFB1C6708F791474444CCC33D0E638412F22F98ADDCF49` |
 | `HamamBrowser_v0.8.0_Android.apk` | **v0.8.0** | `0.16 MB` (`164,654` B) | `F6B15FD6411A2AB74C1DCF5B4922A6F239E215EFFA478CB7F1B97EA40C65ABA1` |
