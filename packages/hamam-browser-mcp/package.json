@@ -1,7 +1,7 @@
 {
   "name": "hamam-browser-mcp",
-  "version": "1.1.8",
-  "description": "Featherlight (1.25 MB) native MCP browser server for Antigravity, Claude Code, OpenAI Codex, Cursor, Windsurf & VS Code: Shared ..\\webview\\ & EdgeCore Disk Fallback for Stripped Windows 10/RAMDisk, 100% Native Edge Sec-CH-UA/Cloudflare compatibility, True per-session Multi-Agent isolation, 19 native MCP tools (-96.9% BPE tokens), 1,200-line live diagnostics, two-way live control, offline Windows OCR & 19/19 security hardening.",
+  "version": "1.1.9",
+  "description": "Featherlight (1.25 MB) native MCP browser server for Antigravity, Claude Code, OpenAI Codex, Cursor, Windsurf & VS Code: 3-Stage Auto-Sleep & RAM Guardian (0ms lossless soft-suspend + deep hibernate), cached 15s MCP health bridge (-100ms/call), instant 197ms Bookmarks Center, shared ..\\webview\\ & EdgeCore fallback, 100% Native Edge Sec-CH-UA/Cloudflare compatibility, True Multi-Agent isolation, 19 native MCP tools (-96.9% BPE tokens), 1,200-line live diagnostics & 19/19 security hardening.",
   "type": "module",
   "bin": {
     "hamam-browser-mcp": "bin/hamam-browser-mcp.mjs"
