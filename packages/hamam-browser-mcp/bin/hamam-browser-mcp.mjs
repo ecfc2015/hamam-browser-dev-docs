@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * hamam-browser-mcp: Zero-dependency stdio MCP bridge & auto-launcher for Hamam Browser v1.1.8
+ * hamam-browser-mcp: Zero-dependency stdio MCP bridge & auto-launcher for Hamam Browser v1.1.9
  * Works out of the box with Antigravity, Claude Code (Anthropic), Codex (OpenAI), Cursor, Windsurf & VS Code.
  * License: MIT (Bridge only; Hamam Browser itself is Proprietary Freeware © 2026 Mahmud Hamam / Hamam Tech).
  */
@@ -12,11 +12,11 @@ import os from "node:os";
 import path from "node:path";
 import { spawn, execFileSync } from "node:child_process";
 
-const VERSION = "1.1.8";
+const VERSION = "1.1.9";
 const PORTABLE_ZIP_URL =
-  "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.8/HamamBrowser_v1.1.8_Windows_x64.zip";
+  "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.9/HamamBrowser_v1.1.9_Windows_x64.zip";
 const PORTABLE_ZIP_SHA256 =
-  "FCE9280853195BB71B9D3C97BA24D5320A06354CE3FB5E2C38E1EDA68941295C";
+  "0E7B089770D031A6E684243E8253B36E07EA7FCBA85FAA7E5A5A13A225DB5D50";
 
 function parseArgs(argv) {
   const cfg = {
@@ -86,6 +86,8 @@ const baseUrl = `http://127.0.0.1:${cfg.port}`;
 let managedChild = null;
 let attachedSharedHost = false;
 let ensurePromise = null;
+let lastServerVerifiedMs = 0;
+const HEALTH_CACHE_TTL_MS = 15000;
 
 function findInstalledBinary() {
   if (cfg.exe && fs.existsSync(cfg.exe)) return cfg.exe;
@@ -448,8 +450,23 @@ async function forwardMcpRequest(msg) {
   }
 
   try {
-    await ensureHamamRunning();
-    const res = await localHttpJson("POST", "/mcp", msg, 60000);
+    if (Date.now() - lastServerVerifiedMs > HEALTH_CACHE_TTL_MS) {
+      await ensureHamamRunning();
+      lastServerVerifiedMs = Date.now();
+    }
+
+    let res;
+    try {
+      res = await localHttpJson("POST", "/mcp", msg, 60000);
+      if (res.status === 401) throw new Error("MCP auth token refreshed");
+    } catch {
+      // Auto-recover transparently if Hamam Browser restarted or changed port/token
+      lastServerVerifiedMs = 0;
+      await ensureHamamRunning();
+      lastServerVerifiedMs = Date.now();
+      res = await localHttpJson("POST", "/mcp", msg, 60000);
+    }
+
     if (res.status < 200 || res.status >= 300) {
       return {
         jsonrpc: "2.0",
@@ -457,8 +474,10 @@ async function forwardMcpRequest(msg) {
         error: { code: -32000, message: `Hamam Browser MCP HTTP ${res.status}: ${res.text.slice(0, 300)}` },
       };
     }
+    lastServerVerifiedMs = Date.now();
     return JSON.parse(res.text);
   } catch (err) {
+    lastServerVerifiedMs = 0;
     return {
       jsonrpc: "2.0",
       id: msg.id,
