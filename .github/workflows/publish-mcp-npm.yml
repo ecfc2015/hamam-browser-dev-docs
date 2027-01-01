@@ -1,0 +1,60 @@
+name: Publish hamam-browser-mcp to npm (Trusted Publisher)
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Run npm publish --dry-run without publishing"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish-npm:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: packages/hamam-browser-mcp
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          registry-url: "https://registry.npmjs.org"
+
+      - name: Upgrade npm for OIDC Trusted Publishing (>= 11.5.1)
+        run: npm install -g npm@latest && npm --version
+
+      - name: Check if version is already published
+        id: check
+        run: |
+          PKG_NAME=$(node -p "require('./package.json').name")
+          PKG_VER=$(node -p "require('./package.json').version")
+          echo "name=${PKG_NAME}" >> "$GITHUB_OUTPUT"
+          echo "version=${PKG_VER}" >> "$GITHUB_OUTPUT"
+          if npm view "${PKG_NAME}@${PKG_VER}" version >/dev/null 2>&1; then
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+            echo "${PKG_NAME}@${PKG_VER} is already published on npm â€” skipping."
+          else
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+            echo "Ready to publish ${PKG_NAME}@${PKG_VER} via npm Trusted Publishing (OIDC)."
+          fi
+
+      - name: Publish to npm with Provenance (Zero Tokens / Zero Manual 2FA)
+        if: steps.check.outputs.exists == 'false'
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            npm publish --access public --dry-run
+          else
+            npm publish --provenance --access public
+          fi
