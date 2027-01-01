@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * hamam-browser-mcp: Zero-dependency stdio MCP bridge & auto-launcher for Hamam Browser v1.1.5
+ * hamam-browser-mcp: Zero-dependency stdio MCP bridge & auto-launcher for Hamam Browser v1.1.7
  * Works out of the box with Antigravity, Claude Code (Anthropic), Codex (OpenAI), Cursor, Windsurf & VS Code.
  * License: MIT (Bridge only; Hamam Browser itself is Proprietary Freeware © 2026 Mahmud Hamam / Hamam Tech).
  */
@@ -12,11 +12,11 @@ import os from "node:os";
 import path from "node:path";
 import { spawn, execFileSync } from "node:child_process";
 
-const VERSION = "1.1.5";
+const VERSION = "1.1.7";
 const PORTABLE_ZIP_URL =
-  "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.5/HamamBrowser_v1.1.5_Windows_x64.zip";
+  "https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.7/HamamBrowser_v1.1.7_Windows_x64.zip";
 const PORTABLE_ZIP_SHA256 =
-  "9631BAD0A7F523D8D4A0E034E60E4C1A37A37250E3F7949312AA00ABDC4D45DD";
+  "C87AAA336D4ECD85955F8A89475A7328F56AB44DCCF230BBAFA277825D72D1DB";
 
 function parseArgs(argv) {
   const cfg = {
@@ -27,6 +27,7 @@ function parseArgs(argv) {
     exe: process.env.HAMAM_BROWSER_EXE || "",
     profile: process.env.HAMAM_PROFILE || "",
     proKey: process.env.HAMAM_PRO_KEY || "",
+    agentId: process.env.HAMAM_AGENT_ID || "",
     autoInstall: process.env.HAMAM_NO_AUTO_INSTALL !== "1",
     showHelp: false,
   };
@@ -48,11 +49,18 @@ function parseArgs(argv) {
     else if (a === "--profile" && argv[i + 1]) cfg.profile = argv[++i];
     else if (a.startsWith("--pro-key=")) cfg.proKey = a.slice(10);
     else if (a === "--pro-key" && argv[i + 1]) cfg.proKey = argv[++i];
+    else if (a.startsWith("--agent-id=")) cfg.agentId = a.slice(11);
+    else if (a === "--agent-id" && argv[i + 1]) cfg.agentId = argv[++i];
   }
   return cfg;
 }
 
 const cfg = parseArgs(process.argv.slice(2));
+const AGENT_SESSION_ID =
+  (cfg.agentId || "")
+    .trim()
+    .replace(/[^a-zA-Z0-9._-]/g, "")
+    .slice(0, 32) || `ag_${crypto.randomBytes(4).toString("hex")}`;
 
 if (cfg.showHelp) {
   process.stderr.write(
@@ -174,6 +182,7 @@ function localHttpJson(method, urlPath, bodyObj = null, timeoutMs = 30000) {
     const lines = [
       `${method} ${urlPath} HTTP/1.1`,
       `Host: 127.0.0.1:${cfg.port}`,
+      `X-Hamam-Agent-Id: ${AGENT_SESSION_ID}`,
       `Connection: close`,
     ];
     if (cfg.token) {
@@ -409,6 +418,9 @@ async function ensureHamamRunning() {
       while (Date.now() < deadline) {
         if (await isServerAlive()) {
           log(`Connected to Hamam Browser MCP server on 127.0.0.1:${cfg.port}`);
+          if (!cfg.proKey) {
+            log("14 Core MCP tools free forever · Unlimited Pro Turbo (batch/read_many) offline keys: https://hamam.shiklikofficial.com/pro.html");
+          }
           return;
         }
         await new Promise((r) => setTimeout(r, 200));
