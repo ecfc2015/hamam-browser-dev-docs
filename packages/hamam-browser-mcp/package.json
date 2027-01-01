@@ -1,7 +1,7 @@
 {
   "name": "hamam-browser-mcp",
-  "version": "1.1.5",
-  "description": "Featherlight (1.20 MB) native MCP browser server for Antigravity, Claude Code, OpenAI Codex, Cursor, Windsurf & VS Code: 19 native MCP tools with outline/section/no_links page narrowing (-96.9% BPE tokens), two-way live control, offline Windows OCR, local TTL/ETag cache & 19/19 security hardening.",
+  "version": "1.1.7",
+  "description": "Featherlight (1.25 MB) native MCP browser server for Antigravity, Claude Code, OpenAI Codex, Cursor, Windsurf & VS Code: 100% Native Edge Sec-CH-UA/Cloudflare compatibility, True per-session Multi-Agent isolation, 19 native MCP tools (-96.9% BPE tokens), 1,200-line live diagnostics, two-way live control, offline Windows OCR & 19/19 security hardening.",
   "type": "module",
   "bin": {
     "hamam-browser-mcp": "bin/hamam-browser-mcp.mjs"
