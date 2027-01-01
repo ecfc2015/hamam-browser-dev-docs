@@ -1,6 +1,6 @@
-# 🕊️ Hamam Browser v1.1.7: Official Docs & Downloads (Windows · Linux · Android)
+# 🕊️ Hamam Browser v1.1.8: Official Docs & Downloads (Windows · Linux · Android)
 
-![Hamam Browser v1.1.7: Featherlight 1.25 MB Native MCP Browser, 100% Native Edge Cloudflare Compatibility & Live Diagnostics](./plugins/antigravity/hamam-browser/assets/v115_launch_infographic_EN.png)
+![Hamam Browser v1.1.8: Featherlight 1.25 MB Native MCP Browser, Portable Shared Runtime & Live Diagnostics](./plugins/antigravity/hamam-browser/assets/v115_launch_infographic_EN.png)
 
 **Hamam Browser** is a fast, featherlight (**1.25 MB** Windows Portable ZIP / **1.37 MB** Windows 1-Click Setup / **0.09 MB** Linux x64 / **0.16 MB** Android APK — ~240× smaller than Chrome and ~600× smaller than Edge!) desktop & AI browser rated **5.0/5 on Microsoft Store**. Built to **Save Tokens (`-96.9%` BPE vs raw HTML/DOM + `outline`/`section`/`no_links` smart page narrowing)**, **Save RAM (`667.7 MB` 5-tab active / `451.8 MB` 5-tab Adaptive Sleep Working Set)**, and stay **Fast, Compatible & Secure (`<150 ms` unified launch, 100% Native Edge `Sec-CH-UA` Cloudflare/OAuth Compatibility, Deadlock-Free New Tabs, `19/19` live security hardening checks passed + Untrusted-Content Prompt-Injection Guard)** with **19 Native MCP Tools** (`14` unlimited free core + `5` Pro Turbo w/ `5` free/day), **1,200-Line Live Diagnostic Log (`Ctrl+Shift+L`)**, **100% Offline Windows Native OCR (`Hamam Smart Lens` — `Alt+O`)**, **Pro Bookmarks Center (`Ctrl+Shift+O`)**, **Viewport-First Streaming Full-Page Translation**, **100% Zero-Leak 10-Language UI (`9,114` verified translations)**, **Pro History & Activity Center (`Ctrl+H`)**, **Family Safe Shield + PIN**, **450+ Ad & Tracker Shield**, and **zero browsing telemetry**.
 
@@ -24,15 +24,24 @@
 
 | Platform | Version | Package | Size | Direct Download / Store |
 | :--- | :--- | :--- | :--- | :--- |
-| **Windows 10 & 11 (Store)** | **v1.1.7** | Official Microsoft Store Package (`MSIX`) | **1.74 MB** | [Get it on Microsoft Store](https://apps.microsoft.com/detail/9MSX4TQ9LW9W) |
-| **Windows 10 & 11 (Setup)** | **v1.1.7** | 1-Click Standalone Installer (`EXE`) | **1.37 MB** | [HamamBrowser_Setup.exe](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.7/HamamBrowser_Setup.exe) |
-| **Windows 10 & 11 (Portable)** | **v1.1.7** | Zero-Install Portable Archive (`ZIP`) | **1.25 MB** | [HamamBrowser_v1.1.7_Windows_x64.zip](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.7/HamamBrowser_v1.1.7_Windows_x64.zip) |
+| **Windows 10 & 11 (Store)** | **v1.1.8** | Official Microsoft Store Package (`MSIX`) | **1.75 MB** | [Get it on Microsoft Store](https://apps.microsoft.com/detail/9MSX4TQ9LW9W) |
+| **Windows 10 & 11 (Setup)** | **v1.1.8** | 1-Click Standalone Installer (`EXE`) | **1.37 MB** | [HamamBrowser_Setup.exe](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.8/HamamBrowser_Setup.exe) |
+| **Windows 10 & 11 (Portable)** | **v1.1.8** | Zero-Install Portable Archive (`ZIP`) | **1.25 MB** | [HamamBrowser_v1.1.8_Windows_x64.zip](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.8/HamamBrowser_v1.1.8_Windows_x64.zip) |
 | **Linux x64 (Debian / Ubuntu)** | **v0.8.0** | Native `.deb` & Portable `.tar.gz` | **0.09 MB** | [Linux .deb](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.8.1/HamamBrowser_v0.8.0_Linux_x64.deb) · [Linux .tar.gz](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.8.1/HamamBrowser_v0.8.0_Linux_x64.tar.gz) |
 | **Android 7.0+** | **v0.8.0** | Native Signed Package (`APK`) | **0.16 MB** | [HamamBrowser_v0.8.0_Android.apk](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.8.1/HamamBrowser_v0.8.0_Android.apk) |
 
 ---
 
-## ✨ What's New in v1.1.7 (100% Native Edge Cloudflare/OAuth Compatibility, Deadlock-Free New Tabs & 1,200-Line Live Diagnostic Log)
+## ✨ What's New in v1.1.8 (Portable / RAMDisk Shared Runtime & Stripped Windows 10 Auto-Fallback — Community Feedback!)
+
+- **📁 Shared Parent `..\webview\` & `..\Data\` Portable Upgrades (Zero Copying Between Releases!):** Portable and RAMDisk users can now keep ONE trimmed `webview\` folder (plus optional `portable.ini` + `Data\`) in a parent folder (e.g. `R:\Hamam\webview\`) and simply extract each new release ZIP into its own subfolder (`R:\Hamam\HamamBrowser_v1.1.8_Windows_x64\`) — Hamam automatically detects `..\webview\`, `..\WebView2\`, `..\WebView2Fixed\`, `..\FixedRuntime\`, and `..\portable.ini` without re-copying hundreds of MBs!
+- **🛟 Automatic `EdgeWebView` / `EdgeCore` Disk Fallback for Stripped Windows 10 / LTSC:** If Windows WebView2 registry keys or `MicrosoftEdgeUpdate.exe` were removed (causing the Evergreen installer to say "already installed" while apps fail to locate it), Hamam now falls back automatically to the newest versioned `msedgewebview2.exe` + `msedge.dll` found in `EdgeWebView\Application\` or `EdgeCore\` on disk — zero redundant 2 GB re-downloads!
+- **📂 CLI `--webview2-dir=<path>`, `webview.path` Pointer & 1-Click Local Folder Picker:** Launch directly against any custom/RAMDisk runtime with `--webview2-dir=R:\webview` (or `--runtime-dir=`), save a 1-line `webview.path` pointer file, or click **Select Local Folder...** right inside the missing-runtime dialog. Live Diagnostics (`Ctrl+Shift+L`) now logs the exact resolved runtime source (`CLI`, `Local`, `Parent ..\webview`, `Evergreen`, or `Disk Fallback`).
+- **🧼 Installer Splash Polish:** Fixed legacy version text in `HamamBrowser_Setup.exe` splash window so it dynamically displays `v1.1.8`.
+
+---
+
+### Included Milestone Highlights (`v1.1.7`)
 
 - **🛡️ 100% Native Microsoft Edge `Sec-CH-UA` & Cloudflare/Keycloak/OAuth Compatibility:** Aligns HTTP `Sec-CH-UA*` Client Hints and JS `navigator.userAgentData` with standard Microsoft Edge (removing the embedded `Microsoft Edge WebView2` token), isolates Cloudflare Turnstile / hCaptcha / reCAPTCHA / Keycloak / OIDC pages from script injection and AdBlock, and runs a safe one-time upgrade migration that clears stale legacy UA-bound `cf_clearance` cookies without touching login sessions.
 - **⚡ Deadlock-Free New Tab & Popup Engine (`target="_blank"` & OAuth):** Normal same-origin `target="_blank"` links now open in clean independent tabs (matching Chrome/Edge implicit `rel="noopener"`), completely eliminating WebView2 30-second `RenderProcessUnresponsive` white screens on modern SaaS/accounting apps; true JS/OAuth/payment/KEP popups complete `NewWindowRequested` handoff before switching focus. Blocked async telemetry beacons (`Fetch`/`XHR`/`Ping`) now return `204 No Content`, stopping 300+ SPA retry storms.
