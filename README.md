@@ -1,12 +1,14 @@
-# 🕊️ Hamam Browser v1.1.9: Official Docs & Downloads (Windows · Linux · Android)
+# 🕊️ Hamam Browser v1.2.0: Official Docs & Downloads (Windows · Linux · Android)
 
-![Hamam Browser v1.1.9: Featherlight 1.25 MB Native MCP Browser, 3-Stage RAM Guardian & Live Diagnostics](./plugins/antigravity/hamam-browser/assets/v119_launch_card_EN.jpg)
+![Hamam Browser v1.2.0: Featherlight 1.27 MB Native MCP Browser, Smart Save Ctrl+S, 3-Stage RAM Guardian & 20/20 Security](./plugins/antigravity/hamam-browser/assets/v119_launch_card_EN.jpg)
 
-**Hamam Browser** is a fast, featherlight (**1.25 MB** Windows Portable ZIP / **1.37 MB** Windows 1-Click Setup / **0.09 MB** Linux x64 / **0.16 MB** Android APK — ~240× smaller than Chrome and ~600× smaller than Edge!) desktop & AI browser rated **5.0/5 on Microsoft Store**. Built to **Save Tokens (`-96.9%` BPE vs raw HTML/DOM + `outline`/`section`/`no_links` smart page narrowing)**, **Save RAM (`667.7 MB` 5-tab active / `451.8 MB` 5-tab Adaptive Sleep Working Set)**, and stay **Fast, Compatible & Secure (`<150 ms` unified launch, 100% Native Edge `Sec-CH-UA` Cloudflare/OAuth Compatibility, Deadlock-Free New Tabs, `19/19` live security hardening checks passed + Untrusted-Content Prompt-Injection Guard)** with **19 Native MCP Tools** (`14` unlimited free core + `5` Pro Turbo w/ `5` free/day), **1,200-Line Live Diagnostic Log (`Ctrl+Shift+L`)**, **100% Offline Windows Native OCR (`Hamam Smart Lens` — `Alt+O`)**, **Pro Bookmarks Center (`Ctrl+Shift+O`)**, **Viewport-First Streaming Full-Page Translation**, **100% Zero-Leak 10-Language UI (`9,114` verified translations)**, **Pro History & Activity Center (`Ctrl+H`)**, **Family Safe Shield + PIN**, **450+ Ad & Tracker Shield**, and **zero browsing telemetry**.
+**Hamam Browser** is a fast, featherlight (**1.27 MB** Windows Portable ZIP / **1.39 MB** Windows 1-Click Setup / **0.09 MB** Linux x64 / **0.16 MB** Android APK — ~240× smaller than Chrome and ~600× smaller than Edge!) desktop & AI browser rated **5.0/5 on Microsoft Store**. Built to **Save Tokens (`-96.9%` BPE vs raw HTML/DOM + `outline`/`section`/`no_links` smart page narrowing)**, **Save RAM (`667.7 MB` 5-tab active / `451.8 MB` 5-tab Adaptive Sleep Working Set)**, and stay **Fast, Compatible & Secure (`<150 ms` unified launch, 100% Native Edge `Sec-CH-UA` Cloudflare/OAuth Compatibility, Deadlock-Free New Tabs, `20/20` live security hardening checks incl. DOM password redaction + OAuth/2FA log scrubbing)** with **Smart Save (`Ctrl+S` clean offline HTML/Markdown)**, **19 Native MCP Tools** (`14` unlimited free core + `5` Pro Turbo w/ `5` free/day), **1,200-Line Live Diagnostic Log (`Ctrl+Shift+L`)**, **100% Offline Windows Native OCR (`Hamam Smart Lens` — `Alt+O`)**, **Pro Bookmarks Center (`Ctrl+Shift+O`)**, **Viewport-First Streaming Full-Page Translation**, **100% Zero-Leak 10-Language UI (`9,114` verified translations)**, **Pro History & Activity Center (`Ctrl+H`)**, **Family Safe Shield + PIN**, **450+ Ad & Tracker Shield**, and **zero browsing telemetry**.
 
 > **🪟 Official Microsoft Store (Windows 10 & 11 — 5.0/5 Rating):** https://apps.microsoft.com/detail/9MSX4TQ9LW9W  
 > **🌐 Official Website & All Downloads:** https://hamam.shiklikofficial.com/  
 > **⚡ Founding Pro ($19 One-Time) & Team ($79 / 5 Seats) Licensing:** https://hamam.shiklikofficial.com/pro.html  
+> **📦 SourceForge Mirror (All Releases):** https://sourceforge.net/projects/hamam-browser/  
+> **🔌 TensorBlock MCP Index:** https://www.tensorblock.co/mcp/servers/github-ecfc2015-hamam-browser-dev-docs-d4da0843  
 > **🔒 Security Architecture & Verification:** [`SECURITY.md`](./SECURITY.md) · [`security.html`](https://hamam.shiklikofficial.com/security.html)  
 > **🤖 AI / LLM Technical Context:** [`llms.txt`](https://hamam.shiklikofficial.com/llms.txt) · [`llms-full.txt`](https://hamam.shiklikofficial.com/llms-full.txt)  
 > **🎬 Live Demo — Photo-to-Form AI Autofill (YouTube):** https://youtu.be/EkxXdAwYL3c  
@@ -15,24 +17,40 @@
 > **💛 itch.io Page & Devlogs:** https://hamamstudios.itch.io/hamam-browser  
 > **🔌 MCP Servers Directory:** https://mcpservers.org/servers/ecfc2015/hamam-browser-dev-docs  
 > **💬 Community & Release Notes:** https://www.reddit.com/r/HamamBrowser/  
-> **📄 License:** Proprietary Freeware (`© 2026 Mahmud Hamam / Hamam Tech` — 100% free personal & commercial use, zero ads, zero tracking).  
+> **📧 Support & Licensing:** `support@shiklikofficial.com` · `contact@shiklikofficial.com`  
+> **📄 License:** Proprietary Freeware (`© 2026-2027 Mahmud Hamam / Hamam Tech` — 100% free personal & commercial use, zero ads, zero tracking).  
 > *This repository hosts public CLI, REST API, MCP documentation, client examples, and official release binaries. The browser source code itself is proprietary freeware.*
 
 ---
 
-## 📦 All 3 Operating Systems in ~1.45 MB Combined (Portable)
+## 📦 All 3 Operating Systems in ~1.52 MB Combined (Portable)
 
 | Platform | Version | Package | Size | Direct Download / Store |
 | :--- | :--- | :--- | :--- | :--- |
-| **Windows 10 & 11 (Store)** | **v1.1.9** | Official Microsoft Store Package (`MSIX`) | **1.75 MB** | [Get it on Microsoft Store](https://apps.microsoft.com/detail/9MSX4TQ9LW9W) |
-| **Windows 10 & 11 (Setup)** | **v1.1.9** | 1-Click Standalone Installer (`EXE`) | **1.37 MB** | [HamamBrowser_Setup.exe](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.9/HamamBrowser_Setup.exe) |
-| **Windows 10 & 11 (Portable)** | **v1.1.9** | Zero-Install Portable Archive (`ZIP`) | **1.25 MB** | [HamamBrowser_v1.1.9_Windows_x64.zip](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.1.9/HamamBrowser_v1.1.9_Windows_x64.zip) |
+| **Windows 10 & 11 (Store)** | **v1.2.0** | Official Microsoft Store Package (`MSIX`) | **1.85 MB** | [Get it on Microsoft Store](https://apps.microsoft.com/detail/9MSX4TQ9LW9W) |
+| **Windows 10 & 11 (Setup)** | **v1.2.0** | 1-Click Standalone Installer (`EXE`) | **1.39 MB** | [HamamBrowser_Setup.exe](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.2.0/HamamBrowser_Setup.exe) |
+| **Windows 10 & 11 (Portable)** | **v1.2.0** | Zero-Install Portable Archive (`ZIP`) | **1.27 MB** | [HamamBrowser_v1.2.0_Windows_x64.zip](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v1.2.0/HamamBrowser_v1.2.0_Windows_x64.zip) |
 | **Linux x64 (Debian / Ubuntu)** | **v0.8.0** | Native `.deb` & Portable `.tar.gz` | **0.09 MB** | [Linux .deb](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.8.1/HamamBrowser_v0.8.0_Linux_x64.deb) · [Linux .tar.gz](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.8.1/HamamBrowser_v0.8.0_Linux_x64.tar.gz) |
 | **Android 7.0+** | **v0.8.0** | Native Signed Package (`APK`) | **0.16 MB** | [HamamBrowser_v0.8.0_Android.apk](https://github.com/ecfc2015/hamam-browser-dev-docs/releases/download/v0.8.1/HamamBrowser_v0.8.0_Android.apk) |
 
 ---
 
-## ✨ What's New in v1.1.9 (3-Stage RAM Guardian, 32-Tab Battle-Tested Stability & Faster MCP Bridge!)
+## ✨ What's New in v1.2.0 (Smart Save `Ctrl+S`, 20/20 Security Hardening & Zero-Leak Multi-Agent RAM Reaper!)
+
+- **✨ NEW Smart Save (`Ctrl+S`) — Requested by `@leao-nardo` (Issue #6):** Press `Ctrl+S` (or pick from the Menu / right-click context menu) to open a native Dark/Light & RTL-aware 4-mode Smart Save dialog with `[1]`–`[4]` quick keys:
+  - **`[1]` Smart Clean Offline Page (`.html`)** *(Recommended)*: Extracts ONLY headings, paragraphs, lists, code, **tables**, and **content images** — strips scripts, ads, navbars & layout bloat (`90%–98%` smaller than raw HTML!) with optional **1-file offline image embedding** (same-origin canvas + bounded C# parallel fetch).
+  - **`[2]` Smart Clean Markdown (`.md`)**: Structured headings, Markdown tables, and image links ready for Obsidian, Notion, or LLM context, with an optional **Strip hyperlink URLs** checkbox.
+  - **`[3]` Clean Readable Text (`.txt`)**: Main article text & tables only — zero sidebar clutter.
+  - **`[4]` Full Original Webpage (`.html`)**: Classic full raw DOM HTML save whenever you need complete archival fidelity.
+- **🧠 Zero-Leak Multi-Agent Idle Reaper (Fixed `AgentTabs` Accumulation after `pause_for_human`):** Calling `browser_pause_for_human` on one session previously left `_agentPausedForHuman` sticky and paused idle tab cleanup for all other concurrent sessions. In `v1.2.0`, pause state is scoped strictly to the single paused session, auto-clears the moment that session resumes (plus a 15-minute safety ceiling), and continues reaping all other idle sessions cleanly (cutting peak multi-agent RAM from `4.5 GB` down to `~1.2 GB`).
+- **🔐 20/20 Security Hardening — DOM Map Password Redaction & Nuclear-Clean OAuth/2FA Log Scrubbing:**
+  - `browser_get_dom_map` now unconditionally redacts all `<input type="password">` values as `[REDACTED]` so no AI agent ever sees typed password characters.
+  - `Ctrl+Shift+L` Live Diagnostics now strips full query strings on auth/OAuth/SSO/2FA URLs (`?[AUTH_REDACTED]`), scrubs long opaque tokens (`sidt`, `part`, `TL`, `encrypted_context`, `gis_params`, and any token `>= 32` chars) and personal email addresses (`[EMAIL_REDACTED]`), and adds a 100% privacy-first **`📧 Email Support`** button (copies the sanitized log to clipboard & opens your mail client to `support@shiklikofficial.com` — zero silent telemetry).
+- **⚡ Cleaner OAuth/GSI Popup Handling:** Skips redundant `AutoRetry(1/1)` on completed `http=200` OAuth/Google Sign-In popup handoffs (`/gsi/transform`, `/oauth`, `/callback`).
+
+---
+
+### Included Milestone Highlights (`v1.1.9`)
 
 - **🧠 3-Stage Adaptive RAM Guardian (`0 ms` Lossless Soft-Suspend + Automatic Deep-Hibernate):**
   - **Stage 1:** Background tabs enter lossless `TrySuspendAsync` (`0 ms` instant wake, zero reload) after `25–45s`, silencing SPA/YouTube polling immediately.
