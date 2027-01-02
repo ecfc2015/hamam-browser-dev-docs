@@ -1,5 +1,7 @@
 # 🕊️ hamam-browser-mcp (`v1.1.9`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ecfc2015-hamam-browser-dev-docs-d4da0843/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ecfc2015-hamam-browser-dev-docs-d4da0843)
+
 **Save Tokens (-96.9% BPE + Smart `outline`/`section`/`no_links` Narrowing) · Save RAM · 19/19 Security Hardened**
 
 Connect **Hamam Browser (`v1.1.9`)** directly to **Antigravity**, **Claude Code (Anthropic)**, **Codex (OpenAI)**, **Cursor**, **Windsurf**, and **VS Code** in one command.
